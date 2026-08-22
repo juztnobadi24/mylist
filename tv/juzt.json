@@ -1,708 +1,4 @@
 [
-
-      
-      
-       {
-    "nanoid": "k_plus",
-    "name": "K+",
-    "sources": {
-      "streams": ["http://linearjitp-playback.astro.com.my/dash-wv/linear/9983/default_ott.mpd"],
-      "logo": "https://i.imgur.com/Nd9gqA2.png",
-      "drm": { "aa48b28bd723f91214887df6ed9fad10": "b5a3a800848120c843ae0fa68c09c261" }
-    },
-    "languages": ["tgl", "eng"],
-    "country": "ph",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "axn_hd",
-    "name": "AXN HD",
-    "sources": {
-      "streams": ["https://linearjitp-playback.astro.com.my/dash-wv/linear/2303/default_ott.mpd"],
-      "logo": "https://divign0fdw3sv.cloudfront.net/Images/ChannelLogo/contenthub/131_144.png",
-      "drm": { "c24a7811d9ab46b48b746a0e7e269210": "c321afe1689b07d5b7e55bd025c483ce" }
-    },
-    "languages": ["tgl", "eng"],
-    "country": "ph",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "celestial_movies",
-    "name": "Celestial Movies",
-    "sources": {
-      "streams": ["https://linearjitp-playback.astro.com.my/dash-wv/linear/506/default_ott.mpd"],
-      "logo": "https://i.imgur.com/Mb5ssnu.png",
-      "drm": { "c5c1ba26907291afec11a9a78d513410": "361197805d0149c29801946cf2dde67c" }
-    },
-    "languages": ["tgl", "eng"],
-    "country": "ph",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "discovery_asia",
-    "name": "Discovery Asia",
-    "sources": {
-      "streams": ["https://linearjitp-playback.astro.com.my/dash-wv/linear/501/default_ott.mpd"],
-      "logo": "https://static.wikia.nocookie.net/tvfanon6528/images/3/33/Discovery_Asia_%282017-.n.v.%29.png/revision/latest/scale-to-width-down/1200?cb=20180408072813",
-      "drm": { "3ff02fcd80c2e3230c52ae70fe903410": "c3a58ec867cc25829e1fbe8938442553" }
-    },
-    "languages": ["tgl", "eng"],
-    "country": "ph",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "tlc",
-    "name": "TLC",
-    "sources": {
-      "streams": ["https://linearjitp-playback.astro.com.my/dash-wv/linear/2709/default_ott.mpd"],
-      "logo": "https://i.imgur.com/08PRNMO.png",
-      "drm": { "942ec156203b2aca1ddf3498f663c110": "7f5d6c69698ddefcb74553431b2b1c98" }
-    },
-    "languages": ["tgl", "eng"],
-    "country": "ph",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "nickelodeon",
-    "name": "Nickelodeon",
-    "sources": {
-      "streams": ["https://linearjitp-playback.astro.com.my/dash-wv/linear/2511/default_ott.mpd"],
-      "logo": "http://apkip.tv/logos/UK/Nickelodeon.uk.png",
-      "drm": { "d8520e96a1283ab6e5be538474bfa810": "bda5f7bbc1e44096f779a0619fe9881f" }
-    },
-    "languages": ["tgl", "eng"],
-    "country": "ph",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "cnbc_asia",
-    "name": "CNBC Asia",
-    "sources": {
-      "streams": ["https://linearjitp-playback.astro.com.my/dash-wv/linear/900/default_ott.mpd"],
-      "logo": "https://i.imgur.com/gvfnucC.png",
-      "drm": { "c3a38f1340531759a1ca97bc5d80c810": "602827a870d49862d1a23f2912957b4c" }
-    },
-    "languages": ["tgl", "eng"],
-    "country": "ph",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "adult_swim",
-    "name": "Adult Swim",
-    "sources": {
-      "streams": ["https://a116aivottlinear-a.akamaihd.net/OTTB/pdx-nitro/live/clients/dash/enc/rwcf8uax9l/out/v1/13ccaaacbe1143e69b7732fced73f0ab/cenc.mpd"],
-      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/canada/adult-swim-ca.png",
-      "drm": { "cc26110bb0d29d0e4452d42602846080": "4a2e5782e26a3e2d7dd0431205c14518" }
-    },
-    "languages": ["tgl", "eng"],
-    "country": "ph",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "ytv",
-    "name": "YTV",
-    "sources": {
-      "streams": ["https://a196aivottlinear-a.akamaihd.net/OTTB/pdx-nitro/live/clients/dash/enc/o7aqpbb6vv/out/v1/f8f6ef738ef24c4f8176d561ffb8a157/cenc.mpd"],
-      "logo": "https://i.imgur.com/LXoPZ8x.png",
-      "drm": { "6f0aeae5779f1dcaef23f0bfbc828220": "7bcef3cf93de00e3daeb190d15b1ec05" }
-    },
-    "languages": ["tgl", "eng"],
-    "country": "ph",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "disney_channel",
-    "name": "Disney Channel",
-    "sources": {
-      "streams": ["https://a77aivottepl-a.akamaihd.net/pdx-nitro/live/clients/dash/enc/zuf794yutz/out/v1/ca3534bfe4f148298b36719204d108e0/cenc.mpd"],
-      "logo": "http://apkip.tv/logos/Canada/DisneyChannel.ca.png",
-      "drm": { "be9caaa813c5305e761c66ac63645901": "3d40f2990ec5362ca5be3a3c9bb8f8b4" }
-    },
-    "languages": ["tgl", "eng"],
-    "country": "ph",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "anc_ph",
-    "name": "ANC Ph",
-    "sources": {
-      "streams": ["https://abslive.akamaized.net/dash/live/2027618/anc-ph3/manifest.mpd"],
-      "logo": "https://i.imgur.com/Bcu69bU.png",
-      "drm": { "b6d6e536f8fa4d8b93627af0128cf00d": "e73c8dcfdea374ae576ced342f6c73a2" }
-    },
-    "languages": ["tgl", "eng"],
-    "country": "ph",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "w_sport",
-    "name": "W-Sport",
-    "sources": {
-      "streams": ["https://linearjitp-playback.astro.com.my/dash-wv/linear/5060/default_ott.mpd"],
-      "logo": "https://i.imgur.com/ZP44cPH.png",
-      "drm": { "010cbb9cf1a01ead38070730d38bc710": "9cd5c0d1e54c22e035d88dd3c1dfc84c" }
-    },
-    "languages": ["tgl", "eng"],
-    "country": "ph",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "bein_sports_1",
-    "name": "Bein Sports 1",
-    "sources": {
-      "streams": ["https://otte.live.fly.ww.aiv-cdn.net/syd-nitro/live/clients/dash/enc/ghwcl6hv68/out/v1/83536910d8034e9b9895a20fbe1c1687/cenc.mpd"],
-      "logo": "https://divign0fdw3sv.cloudfront.net/Images/ChannelLogo/contenthub/236_144.png",
-      "drm": { "335dad778109954503dcbb21dc92015f": "24bfd75d436cbf73168a2a2dccd40281" }
-    },
-    "languages": ["tgl", "eng"],
-    "country": "ph",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "bein_sports_2_au",
-    "name": "Bein Sports 2 AU",
-    "sources": {
-      "streams": ["https://otte.live.fly.ww.aiv-cdn.net/syd-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1/83985c68e4174e90a58a1f2c024be4c9/cenc.mpd"],
-      "logo": "http://linear-poster.astro.com.my/prod/logo/beINSPORTS2.png",
-      "drm": { "0b42be2664d7e811d04f3e504e0924c5": "ae24090123b8c72ac5404dc152847cb8" }
-    },
-    "languages": ["tgl", "eng"],
-    "country": "ph",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "bein_sports_3_hd_au",
-    "name": "Bein Sports 3 HD AU",
-    "sources": {
-      "streams": ["https://otte.live.fly.ww.aiv-cdn.net/syd-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd"],
-      "logo": "https://divign0fdw3sv.cloudfront.net/Images/ChannelLogo/contenthub/313_144.png",
-      "drm": { "7995c724a13748ed970840a8ab5bb9b3": "67bdaf1e2175b9ff682fcdf0e2354b1e" }
-    },
-    "languages": ["tgl", "eng"],
-    "country": "ph",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "bein_sports_3",
-    "name": "Bein Sports 3",
-    "sources": {
-      "streams": ["https://linearjitp-playback.astro.com.my/dash-wv/linear/2705/default_ott.mpd"],
-      "logo": "https://divign0fdw3sv.cloudfront.net/Images/ChannelLogo/contenthub/313_144.png",
-      "drm": { "20c884ef8ed26b2762f8b1a78f2d1910": "042a21bf236ca729b1e343ed6e0a6337" }
-    },
-    "languages": ["tgl", "eng"],
-    "country": "ph",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "abc_australia",
-    "name": "ABC Australia",
-    "sources": {
-      "streams": ["https://linearjitp-playback.astro.com.my/dash-wv/linear/5075/default_ott.mpd"],
-      "logo": "https://i.imgur.com/kVVax44.png",
-      "drm": { "6a9fcc2f94258cee0f2108687c42e710": "99bd7c1ff2391244b4e40e08bef1109d" }
-    },
-    "languages": ["tgl", "eng"],
-    "country": "ph",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "celestial_classic_movies",
-    "name": "Celestial Classic Movies",
-    "sources": {
-      "streams": ["https://linearjitp-playback.astro.com.my/dash-wv/linear/100/default_ott.mpd"],
-      "logo": "https://i.imgur.com/Ira8Sqc.png",
-      "drm": { "a642dd4bf3ea782e19202adefb604b10": "3f59355e15eed1bb219ea1687d55cfbb" }
-    },
-    "languages": ["tgl", "eng"],
-    "country": "ph",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "gma_pinoy_tv",
-    "name": "GMA Pinoy TV",
-    "sources": {
-      "streams": ["https://abslive.akamaized.net/dash/live/2099522/gmapt3/manifest.mpd"],
-      "logo": "https://i.imgur.com/ZOqMJfw.png",
-      "drm": { "7b5d15a7385546768aca9fd505ad5e16": "f534393c84c1a9c17fa36bc3a4380981" }
-    },
-    "languages": ["tgl", "eng"],
-    "country": "ph",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "gma_life_tv",
-    "name": "GMA Life TV",
-    "sources": {
-      "streams": ["https://abslive.akamaized.net/dash/live/2099522/glife3/manifest.mpd"],
-      "logo": "https://p1.hiclipart.com/preview/960/979/640/tv-channel-icons-pack-gma-life-tv-color-png-icon.jpg",
-      "drm": { "5d308ef487f54107b7da758e195ecbd3": "9d4004d4c065dd4b85ad5bd12c35386f" }
-    },
-    "languages": ["tgl", "eng"],
-    "country": "ph",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "gma_news_tv",
-    "name": "GMA News TV",
-    "sources": {
-      "streams": ["https://abslive.akamaized.net/dash/live/2099522/gnews3/manifest.mpd"],
-      "logo": "https://toppng.com/uploads/preview/ma-news-tv-logo-11563045262oxeappsxdb.png",
-      "drm": { "d5d848730e4a4f9b962290039dd2b96b": "c959dc12f1bff5a66d030117fb7e9855" }
-    },
-    "languages": ["tgl", "eng"],
-    "country": "ph",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "astro_golf",
-    "name": "Astro Golf",
-    "sources": {
-      "streams": ["https://linearjitp-playback.astro.com.my/dash-wv/linear/1003/default_ott.mpd"],
-      "logo": "https://i.imgur.com/YvlcPso.png",
-      "drm": { "705bab5e645b6d7c95588b29520f8110": "28639bcfb5cbee8ff9ca398fcf5bfcd0" }
-    },
-    "languages": ["tgl", "eng"],
-    "country": "ph",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "movies_now",
-    "name": "Movies Now",
-    "sources": {
-      "streams": ["https://times-ott-live.akamaized.net/moviesnow_wv_drm/index.mpd"],
-      "logo": "https://i.imgur.com/3BCg3pS.png",
-      "drm": { "40f019b86241d23ef075633fd7f1e927": "058dec845bd340178a388edd104a015e" }
-    },
-    "languages": ["tgl", "eng"],
-    "country": "ph",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "z_cinema_hd",
-    "name": "Z Cinema HD",
-    "sources": {
-      "streams": ["https://linearjitp-playback.astro.com.my/dash-wv/linear/5106/default_ott.mpd"],
-      "logo": "http://linear-poster.astro.com.my/prod/logo/ZeeCinema_2025.png",
-      "drm": { "db96483900762e233aa7830457a0d310": "20f392e5a1021be68fc32bcdb9ec3ad4" }
-    },
-    "languages": ["tgl", "eng"],
-    "country": "ph",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "jeepney_tv",
-    "name": "Jeepney TV",
-    "sources": {
-      "streams": ["https://abslive.akamaized.net/dash/live/2027618/jeepneytv/manifest.mpd"],
-      "logo": "https://i.imgur.com/XETRxUk.png",
-      "drm": { "dc9fec234a5841bb8d06e92042c741ec": "225676f32612dc803cb4d0f950d063d0" }
-    },
-    "languages": ["tgl", "eng"],
-    "country": "ph",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "cbeebies",
-    "name": "Cbeebies",
-    "sources": {
-      "streams": ["https://s2129134.cdn.mytvnet.vn/pkg20/live_dzones/cbb.smil/manifest.mpd"],
-      "logo": "https://freem3u.xyz/static/images/global/bbc-cbeebies.png",
-      "drm": { "cca73a006b4b39a595207ceb5ed9ca0a": "b833d1f40c261ef78896f97e06f80cdc" }
-    },
-    "languages": ["tgl", "eng"],
-    "country": "ph",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "cinemax",
-    "name": "Cinemax",
-    "sources": {
-      "streams": ["https://cri-streamer3.cdn.3bbtv.com:8443/3bb/live/107/107.mpd"],
-      "logo": "https://gigatv.3bbtv.co.th/wp-content/themes/changwattana/assets/channel/107.png",
-      "drm": { "f48caba466394e93b50780f21798787a": "9a074a10db4342e7937076b3e52f6029" }
-    },
-    "languages": ["tgl", "eng"],
-    "country": "ph",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "national_geographic_wild",
-    "name": "National Geographic Wild",
-    "sources": {
-      "streams": ["https://cache07.zapitv.com/live/eds_c2/nat_geo_wild_hd/dash_live_ez/nat_geo_wild_hd.mpd"],
-      "logo": "https://i.imgur.com/9gq2SE9l.png",
-      "drm": { "76f4714902e048e481eb4224d1cf0e66": "ea1d9b76cf4425d20513f8d660ee69e4" }
-    },
-    "languages": ["tgl", "eng"],
-    "country": "ph",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "astro_daebak",
-    "name": "Astro Daebak",
-    "sources": {
-      "streams": ["https://linearjitp-playback.astro.com.my/dash-wv/linear/5211/default_primary.mpd"],
-      "logo": "https://linear-poster.astro.com.my/prod/logo/AstroDaebak.png",
-      "drm": { "4a2285bc4c5593c6ec41e95494f6b510": "b10ab951eab1556c78b410ce0cd6dfef" }
-    },
-    "languages": ["tgl", "eng"],
-    "country": "ph",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "kapamilya_channel",
-    "name": "Kapamilya Channel",
-    "sources": {
-      "streams": ["https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01006-abs-cbn-kapcha-dash-abscbnono/manifest.mpd"],
-      "logo": "https://i.imgur.com/WcYS3S3.png",
-      "drm": { "292dee4236d04054910e9706ee22626b": "b7c5d3220f6eb6e042a2bcb367b5c09b" }
-    },
-    "languages": ["tgl", "eng"],
-    "country": "ph",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "cartoonito",
-    "name": "Cartoonito",
-    "sources": {
-      "streams": ["https://cco-streamer1.cdn.3bbtv.com:8443/3bb/live/302/302.mpd"],
-      "logo": "https://i.imgur.com/x1wehbs.png",
-      "drm": { "ad2371259d34404cb89d54a4dc88dcd3": "1ba155e345c4456ba891cbee9b3e1c4c" }
-    },
-    "languages": ["tgl", "eng"],
-    "country": "ph",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "tlc_asia_feed2",
-    "name": "TLC Asia (Feed 2)",
-    "sources": {
-      "streams": ["https://s7771.cdn.mytvnet.vn/pkg20/live_dzones/tlc.smil/manifest.mpd"],
-      "logo": "http://linear-poster.astro.com.my/prod/logo/TLC_v1.png",
-      "drm": { "b6908629732639ada4814a6208296d9c": "7ca9bf03623f77b5e2f16df0b53f274d" }
-    },
-    "languages": ["tgl", "eng"],
-    "country": "ph",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "discovery_turbo_india",
-    "name": "Discovery Turbo India",
-    "sources": {
-      "streams": ["https://d1g8wgjurz8via.cloudfront.net/bpk-tv/Discoveryturbo2/default/index.mpd"],
-      "logo": "https://static.wikia.nocookie.net/logopedia/images/6/61/Discovery_Turbo_2009.svg/revision/latest?cb=20191130171637",
-      "drm": { "c011525969e44b99a86059dbb3cdf4e8": "6700a5d93203417b8585f7de7dd1a09b" }
-    },
-    "languages": ["tgl", "eng"],
-    "country": "ph",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "korean_drama_active",
-    "name": "Korean Drama Active",
-    "sources": {
-      "streams": ["https://d1g8wgjurz8via.cloudfront.net/bpk-tv/Koreandramas2/default/index.mpd"],
-      "logo": "https://i.imgur.com/fNnbBYC.jpeg",
-      "drm": { "ed197e7253c04946903f03bad9afac91": "99ebb8683ea74b70a9fda1cbdc2cc1b4" }
-    },
-    "languages": ["tgl", "eng"],
-    "country": "ph",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "tlc_india",
-    "name": "TLC India",
-    "sources": {
-      "streams": ["https://d1g8wgjurz8via.cloudfront.net/bpk-tv/Tlc2/default/index.mpd"],
-      "logo": "http://linear-poster.astro.com.my/prod/logo/TLC_v1.png",
-      "drm": { "e48e7373d6be47ecab83a20849f6823e": "513ce07a2ee24ffdbe667eff5a9d46a8" }
-    },
-    "languages": ["tgl", "eng"],
-    "country": "ph",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "animal_planet_hd_india",
-    "name": "Animal Planet HD India",
-    "sources": {
-      "streams": ["https://d1g8wgjurz8via.cloudfront.net/bpk-tv/Animalplanethd2/default/index.mpd"],
-      "logo": "https://i.imgur.com/2eC2VJ9.png",
-      "drm": { "df81f15150f74c799fdde64ef49dfb75": "05794a012ae74d77953f2b9fae6804c7" }
-    },
-    "languages": ["tgl", "eng"],
-    "country": "ph",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "bbc_lifestyle",
-    "name": "BBC Lifestyle",
-    "sources": {
-      "streams": ["https://s7770.cdn.mytvnet.vn/pkg20/live_dzones/bbclifestyle.smil/manifest.mpd"],
-      "logo": "https://freem3u.xyz/static/images/global/bbc-lifestyle.png",
-      "drm": { "58b949986ed13294bc01b0f330abc527": "23e8c5f2fe202906ac2d6554d9527299" }
-    },
-    "languages": ["tgl", "eng"],
-    "country": "ph",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "box_hits",
-    "name": "Box Hits",
-    "sources": {
-      "streams": ["https://livebytsctbu.vtvprime.vn/mean/BOXHIT/manifest.mpd"],
-      "logo": "https://static.wikia.nocookie.net/logos/images/8/86/Box_Hits_3D.png/revision/latest?cb=20230124143723&path-prefix=vi",
-      "drm": { "a7c942778e874d43be92b8d0a0cd11b4": "6d54358306571658ffdb952c6560688b" }
-    },
-    "languages": ["tgl", "eng"],
-    "country": "ph",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "box_movie_1",
-    "name": "Box Movie 1",
-    "sources": {
-      "streams": ["https://livebytsctbu.vtvprime.vn/mean/BM1/manifest.mpd"],
-      "logo": "https://static.wikia.nocookie.net/logos/images/5/55/Box_Movie_1_logo_2023.png/revision/latest?cb=20230515132648&path-prefix=vi",
-      "drm": { "a7c942778e874d43be92b8d0a0cd11b4": "6d54358306571658ffdb952c6560688b" }
-    },
-    "languages": ["tgl", "eng"],
-    "country": "ph",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "hollywood_classics",
-    "name": "Hollywood Classics",
-    "sources": {
-      "streams": ["https://livebytsctbu.vtvprime.vn/mean/HC/manifest.mpd"],
-      "logo": "https://static.wikia.nocookie.net/logos/images/0/08/Hollywood_Classics.png/revision/latest?cb=20230123164105&path-prefix=vi",
-      "drm": { "a7c942778e874d43be92b8d0a0cd11b4": "6d54358306571658ffdb952c6560688b" }
-    },
-    "languages": ["tgl", "eng"],
-    "country": "ph",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "mnx_hd",
-    "name": "MNX HD",
-    "sources": {
-      "streams": ["https://times-ott-live.akamaized.net/mnxhd_wv_drm/index.mpd"],
-      "logo": "https://static.wikia.nocookie.net/logopedia/images/b/b3/MNX_logo.png",
-      "drm": { "40f019b86241d23ef075633fd7f1e927": "058dec845bd340178a388edd104a015e" }
-    },
-    "languages": ["tgl", "eng"],
-    "country": "ph",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "mn_plus",
-    "name": "MN+",
-    "sources": {
-      "streams": ["https://times-ott-live.akamaized.net/mnplus_wv_drm/index.mpd"],
-      "logo": "https://static.wikia.nocookie.net/logopedia/images/5/5c/MN%2B_HD.jpg",
-      "drm": { "40f019b86241d23ef075633fd7f1e927": "058dec845bd340178a388edd104a015e" }
-    },
-    "languages": ["tgl", "eng"],
-    "country": "ph",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "romedy_now",
-    "name": "Romedy Now",
-    "sources": {
-      "streams": ["https://times-ott-live.akamaized.net/romedynow_wv_drm/index.mpd"],
-      "logo": "https://static.wikia.nocookie.net/logopedia/images/7/78/Romedy_Now_2019_Black.jpg",
-      "drm": { "40f019b86241d23ef075633fd7f1e927": "058dec845bd340178a388edd104a015e" }
-    },
-    "languages": ["tgl", "eng"],
-    "country": "ph",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "euronews",
-    "name": "EuroNews",
-    "sources": {
-      "streams": ["https://abslive.akamaized.net/dash/live/2027618/euronews/manifest.mpd"],
-      "logo": "https://i.imgur.com/bBNpuCE.jpeg",
-      "drm": { "9ab8802bff2a49b29518d771b9a9a8bd": "51ecbc7e4dc790904c13cebde5eb46fb" }
-    },
-    "languages": ["tgl", "eng"],
-    "country": "ph",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "eurosport",
-    "name": "EUROSPORT",
-    "sources": {
-      "streams": ["https://cri-streamer3.cdn.3bbtv.com:8443/3bb/live/403/403.mpd"],
-      "logo": "https://static.wikia.nocookie.net/logopedia/images/c/c7/Eurosport_inside.png",
-      "drm": { "30cceb96616646fcb9d0d4337d6b1d67": "636003cec1d74b159b599f8dd7260e97" }
-    },
-    "languages": ["tgl", "eng"],
-    "country": "ph",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "shorts_tv_active",
-    "name": "Shorts TV Active",
-    "sources": {
-      "streams": ["https://d1g8wgjurz8via.cloudfront.net/bpk-tv/Shortstv2/default/manifest.mpd"],
-      "logo": "https://static.wikia.nocookie.net/logopedia/images/6/68/ShortsTV_transparent_logo.png",
-      "drm": { "b994480f788d41ddbc805862ac469416": "78a6a0fc1758483595da7113e58e4467" }
-    },
-    "languages": ["tgl", "eng"],
-    "country": "ph",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "z_cinema_india",
-    "name": "Z Cinema India",
-    "sources": {
-      "streams": ["https://d1g8wgjurz8via.cloudfront.net/bpk-tv/Zeecinemahd/default/manifest.mpd"],
-      "logo": "http://linear-poster.astro.com.my/prod/logo/ZeeCinema_2025.png",
-      "drm": { "f56beaac9f124616872c741c9ce4fa4e": "5d40a903238f4ad98abbed1877d4e3d1" }
-    },
-    "languages": ["tgl", "eng"],
-    "country": "ph",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "woman",
-    "name": "Woman",
-    "sources": {
-      "streams": ["https://livebytsctbu.vtvprime.vn/mean/WO/manifest.mpd"],
-      "logo": "https://static.wikia.nocookie.net/logos/images/1/19/WOMAN_logo.png/revision/latest?cb=20230120034059&path-prefix=vi",
-      "drm": { "a7c942778e874d43be92b8d0a0cd11b4": "6d54358306571658ffdb952c6560688b" }
-    },
-    "languages": ["tgl", "eng"],
-    "country": "ph",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "astro_showtime",
-    "name": "Astro Showtime",
-    "sources": {
-      "streams": ["https://linearjitp-playback.astro.com.my/dash-wv/linear/5145/default_primary.mpd"],
-      "logo": "https://linear-poster.astro.com.my/prod/logo/AstroShowtime.png",
-      "drm": { "699fb82c70a7ec297f33aa4423bab510": "ed12557604838121d996f0d78379caa3" }
-    },
-    "languages": ["tgl", "eng"],
-    "country": "ph",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "astro_fam_time",
-    "name": "Astro FAM Time",
-    "sources": {
-      "streams": ["https://linearjitp-playback.astro.com.my/dash-wv/linear/5186/default_primary.mpd"],
-      "logo": "https://linear-poster.astro.com.my/prod/logo/AstroFAMTime_2026.png",
-      "drm": { "07fa6a9f7fe7806bba9b0e97d0ac5b10": "c336fd7c8bb18d17bf63c9e46032a8ed" }
-    },
-    "languages": ["tgl", "eng"],
-    "country": "ph",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "astro_showcase",
-    "name": "Astro Showcase",
-    "sources": {
-      "streams": ["https://linearjitp-playback.astro.com.my/dash-wv/linear/5054/default_primary.mpd"],
-      "logo": "http://linear-poster.astro.com.my/prod/logo/AstroShowcase_2024.png",
-      "drm": { "b8090c8361cc5cc5c1aac0ec2710de10": "ca0d18538845bae2cb4f4a168036f174" }
-    },
-    "languages": ["tgl", "eng"],
-    "country": "ph",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "cinema_one_ph",
-    "name": "Cinema One PH",
-    "sources": {
-      "streams": ["https://abslive.akamaized.net/dash/live/2027618/c1ph/manifest.mpd"],
-      "logo": "https://static.wikia.nocookie.net/russel/images/9/94/Cinema_One_Logo_2020.png",
-      "drm": { "55eddd1e157e4c3b830866e4679e7032": "525030e984567ba8df0af80660952368" }
-    },
-    "languages": ["tgl", "eng"],
-    "country": "ph",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "jimjam_rsee",
-    "name": "JimJam RSEE",
-    "sources": {
-      "streams": ["https://tvcdn.tv.telia.lt/live/eds/JimJam/DASH_5_CPIX_NPVR/JimJam.mpd"],
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/6/62/JimJam.png",
-      "drm": { "d3b2f20862fa7f361fc703d8b9bcd340": "f849ca1496a4c3eca2394628c08493d1" }
-    },
-    "languages": ["tgl", "eng"],
-    "country": "ph",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "cgtn_documentary",
-    "name": "CGTN Documentary",
-    "sources": {
-      "streams": ["http://linearjitp-playback.astro.com.my/dash-wv/linear/5119/default_primary.mpd"],
-      "logo": "https://linear-poster.astro.com.my/prod/logo/CGTN_DOC.png",
-      "drm": { "5082ef4a1f53079360ed8283bbe05c10": "9a837b648a223d23ff05045972dbb6ae" }
-    },
-    "languages": ["tgl", "eng"],
-    "country": "ph",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "music_box",
-    "name": "Music Box",
-    "sources": {
-      "streams": ["https://livebytsctbu.vtvprime.vn/mean/MUSICBOX/manifest.mpd"],
-      "logo": "https://static.wikia.nocookie.net/logos/images/e/e5/Music_Box_3D.png/revision/latest?cb=20221224124435&path-prefix=vi",
-      "drm": { "2942ed303e0d40c9b99c94c587bbf509": "96cda24109734fb7920d799d58d1a9ae" }
-    },
-    "languages": ["tgl", "eng"],
-    "country": "ph",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "aniplus",
-    "name": "Aniplus",
-    "sources": {
-      "streams": ["https://linearjitp-playback.astro.com.my/dash-wv/linear/5600/default_primary.mpd"],
-      "logo": "https://linear-poster.astro.com.my/prod/logo/Aniplus.png",
-      "drm": { "e9cc552a8a2d46ab05c827b6f3a59b10": "ea5f1c775483efae21247b5c48263735" }
-    },
-    "languages": ["tgl", "eng"],
-    "country": "ph",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "astro_boo",
-    "name": "Astro Boo",
-    "sources": {
-      "streams": ["https://linearjitp-playback.astro.com.my/dash-wv/linear/2407/default_primary.mpd"],
-      "logo": "http://linear-poster.astro.com.my/prod/logo/AstroBoo_2024.png",
-      "drm": { "ea4d51ade01bbf3946e0de973051ba10": "f3266bec607f25879f48640f30f1c888" }
-    },
-    "languages": ["tgl", "eng"],
-    "country": "ph",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "iqiyi_hd",
-    "name": "iQIYI HD",
-    "sources": {
-      "streams": ["https://linearjitp-playback.astro.com.my/dash-wv/linear/1006/default_primary.mpd"],
-      "logo": "http://linear-poster.astro.com.my/prod/logo/IQIYI_2022.png",
-      "drm": { "7ef7e913ce85a1131b27036069169a10": "77d98ed71db7524c27875a09a975f9e6" }
-    },
-    "languages": ["tgl", "eng"],
-    "country": "ph",
-    "isGeoBlocked": false
-  },
-      
-      
-      
-      
-      
       
       
       
@@ -1879,81 +1175,776 @@
     "languages": ["tgl", "eng"],
     "country": "us",
     "isGeoBlocked": false
+  },
+ 
+
+
+ 
+
+
+ 
+
+
+
+
+
+
+    
+
+
+
+
+ 
+
+
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    
+
+ 
+
+
+
+
+
+
+
+ 
+ 
+
+ 
+
+
+
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+
+ 
+
+{
+    "nanoid": "k_plus",
+    "name": "K+",
+    "sources": {
+      "streams": ["http://linearjitp-playback.astro.com.my/dash-wv/linear/9983/default_ott.mpd"],
+      "logo": "https://i.imgur.com/Nd9gqA2.png",
+      "drm": { "aa48b28bd723f91214887df6ed9fad10": "b5a3a800848120c843ae0fa68c09c261" }
+    },
+    "languages": ["tgl", "eng"],
+    "country": "ph",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "axn_hd",
+    "name": "AXN HD",
+    "sources": {
+      "streams": ["https://linearjitp-playback.astro.com.my/dash-wv/linear/2303/default_ott.mpd"],
+      "logo": "https://divign0fdw3sv.cloudfront.net/Images/ChannelLogo/contenthub/131_144.png",
+      "drm": { "c24a7811d9ab46b48b746a0e7e269210": "c321afe1689b07d5b7e55bd025c483ce" }
+    },
+    "languages": ["tgl", "eng"],
+    "country": "ph",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "celestial_movies",
+    "name": "Celestial Movies",
+    "sources": {
+      "streams": ["https://linearjitp-playback.astro.com.my/dash-wv/linear/506/default_ott.mpd"],
+      "logo": "https://i.imgur.com/Mb5ssnu.png",
+      "drm": { "c5c1ba26907291afec11a9a78d513410": "361197805d0149c29801946cf2dde67c" }
+    },
+    "languages": ["tgl", "eng"],
+    "country": "ph",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "discovery_asia",
+    "name": "Discovery Asia",
+    "sources": {
+      "streams": ["https://linearjitp-playback.astro.com.my/dash-wv/linear/501/default_ott.mpd"],
+      "logo": "https://static.wikia.nocookie.net/tvfanon6528/images/3/33/Discovery_Asia_%282017-.n.v.%29.png/revision/latest/scale-to-width-down/1200?cb=20180408072813",
+      "drm": { "3ff02fcd80c2e3230c52ae70fe903410": "c3a58ec867cc25829e1fbe8938442553" }
+    },
+    "languages": ["tgl", "eng"],
+    "country": "ph",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "tlc",
+    "name": "TLC",
+    "sources": {
+      "streams": ["https://linearjitp-playback.astro.com.my/dash-wv/linear/2709/default_ott.mpd"],
+      "logo": "https://i.imgur.com/08PRNMO.png",
+      "drm": { "942ec156203b2aca1ddf3498f663c110": "7f5d6c69698ddefcb74553431b2b1c98" }
+    },
+    "languages": ["tgl", "eng"],
+    "country": "ph",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "nickelodeon",
+    "name": "Nickelodeon",
+    "sources": {
+      "streams": ["https://linearjitp-playback.astro.com.my/dash-wv/linear/2511/default_ott.mpd"],
+      "logo": "http://apkip.tv/logos/UK/Nickelodeon.uk.png",
+      "drm": { "d8520e96a1283ab6e5be538474bfa810": "bda5f7bbc1e44096f779a0619fe9881f" }
+    },
+    "languages": ["tgl", "eng"],
+    "country": "ph",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "cnbc_asia",
+    "name": "CNBC Asia",
+    "sources": {
+      "streams": ["https://linearjitp-playback.astro.com.my/dash-wv/linear/900/default_ott.mpd"],
+      "logo": "https://i.imgur.com/gvfnucC.png",
+      "drm": { "c3a38f1340531759a1ca97bc5d80c810": "602827a870d49862d1a23f2912957b4c" }
+    },
+    "languages": ["tgl", "eng"],
+    "country": "ph",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "adult_swim",
+    "name": "Adult Swim",
+    "sources": {
+      "streams": ["https://a116aivottlinear-a.akamaihd.net/OTTB/pdx-nitro/live/clients/dash/enc/rwcf8uax9l/out/v1/13ccaaacbe1143e69b7732fced73f0ab/cenc.mpd"],
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/canada/adult-swim-ca.png",
+      "drm": { "cc26110bb0d29d0e4452d42602846080": "4a2e5782e26a3e2d7dd0431205c14518" }
+    },
+    "languages": ["tgl", "eng"],
+    "country": "ph",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "ytv",
+    "name": "YTV",
+    "sources": {
+      "streams": ["https://a196aivottlinear-a.akamaihd.net/OTTB/pdx-nitro/live/clients/dash/enc/o7aqpbb6vv/out/v1/f8f6ef738ef24c4f8176d561ffb8a157/cenc.mpd"],
+      "logo": "https://i.imgur.com/LXoPZ8x.png",
+      "drm": { "6f0aeae5779f1dcaef23f0bfbc828220": "7bcef3cf93de00e3daeb190d15b1ec05" }
+    },
+    "languages": ["tgl", "eng"],
+    "country": "ph",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "disney_channel",
+    "name": "Disney Channel",
+    "sources": {
+      "streams": ["https://a77aivottepl-a.akamaihd.net/pdx-nitro/live/clients/dash/enc/zuf794yutz/out/v1/ca3534bfe4f148298b36719204d108e0/cenc.mpd"],
+      "logo": "http://apkip.tv/logos/Canada/DisneyChannel.ca.png",
+      "drm": { "be9caaa813c5305e761c66ac63645901": "3d40f2990ec5362ca5be3a3c9bb8f8b4" }
+    },
+    "languages": ["tgl", "eng"],
+    "country": "ph",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "anc_ph",
+    "name": "ANC Ph",
+    "sources": {
+      "streams": ["https://abslive.akamaized.net/dash/live/2027618/anc-ph3/manifest.mpd"],
+      "logo": "https://i.imgur.com/Bcu69bU.png",
+      "drm": { "b6d6e536f8fa4d8b93627af0128cf00d": "e73c8dcfdea374ae576ced342f6c73a2" }
+    },
+    "languages": ["tgl", "eng"],
+    "country": "ph",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "w_sport",
+    "name": "W-Sport",
+    "sources": {
+      "streams": ["https://linearjitp-playback.astro.com.my/dash-wv/linear/5060/default_ott.mpd"],
+      "logo": "https://i.imgur.com/ZP44cPH.png",
+      "drm": { "010cbb9cf1a01ead38070730d38bc710": "9cd5c0d1e54c22e035d88dd3c1dfc84c" }
+    },
+    "languages": ["tgl", "eng"],
+    "country": "ph",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "bein_sports_1",
+    "name": "Bein Sports 1",
+    "sources": {
+      "streams": ["https://otte.live.fly.ww.aiv-cdn.net/syd-nitro/live/clients/dash/enc/ghwcl6hv68/out/v1/83536910d8034e9b9895a20fbe1c1687/cenc.mpd"],
+      "logo": "https://divign0fdw3sv.cloudfront.net/Images/ChannelLogo/contenthub/236_144.png",
+      "drm": { "335dad778109954503dcbb21dc92015f": "24bfd75d436cbf73168a2a2dccd40281" }
+    },
+    "languages": ["tgl", "eng"],
+    "country": "ph",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "bein_sports_2_au",
+    "name": "Bein Sports 2 AU",
+    "sources": {
+      "streams": ["https://otte.live.fly.ww.aiv-cdn.net/syd-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1/83985c68e4174e90a58a1f2c024be4c9/cenc.mpd"],
+      "logo": "http://linear-poster.astro.com.my/prod/logo/beINSPORTS2.png",
+      "drm": { "0b42be2664d7e811d04f3e504e0924c5": "ae24090123b8c72ac5404dc152847cb8" }
+    },
+    "languages": ["tgl", "eng"],
+    "country": "ph",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "bein_sports_3_hd_au",
+    "name": "Bein Sports 3 HD AU",
+    "sources": {
+      "streams": ["https://otte.live.fly.ww.aiv-cdn.net/syd-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd"],
+      "logo": "https://divign0fdw3sv.cloudfront.net/Images/ChannelLogo/contenthub/313_144.png",
+      "drm": { "7995c724a13748ed970840a8ab5bb9b3": "67bdaf1e2175b9ff682fcdf0e2354b1e" }
+    },
+    "languages": ["tgl", "eng"],
+    "country": "ph",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "bein_sports_3",
+    "name": "Bein Sports 3",
+    "sources": {
+      "streams": ["https://linearjitp-playback.astro.com.my/dash-wv/linear/2705/default_ott.mpd"],
+      "logo": "https://divign0fdw3sv.cloudfront.net/Images/ChannelLogo/contenthub/313_144.png",
+      "drm": { "20c884ef8ed26b2762f8b1a78f2d1910": "042a21bf236ca729b1e343ed6e0a6337" }
+    },
+    "languages": ["tgl", "eng"],
+    "country": "ph",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "abc_australia",
+    "name": "ABC Australia",
+    "sources": {
+      "streams": ["https://linearjitp-playback.astro.com.my/dash-wv/linear/5075/default_ott.mpd"],
+      "logo": "https://i.imgur.com/kVVax44.png",
+      "drm": { "6a9fcc2f94258cee0f2108687c42e710": "99bd7c1ff2391244b4e40e08bef1109d" }
+    },
+    "languages": ["tgl", "eng"],
+    "country": "ph",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "celestial_classic_movies",
+    "name": "Celestial Classic Movies",
+    "sources": {
+      "streams": ["https://linearjitp-playback.astro.com.my/dash-wv/linear/100/default_ott.mpd"],
+      "logo": "https://i.imgur.com/Ira8Sqc.png",
+      "drm": { "a642dd4bf3ea782e19202adefb604b10": "3f59355e15eed1bb219ea1687d55cfbb" }
+    },
+    "languages": ["tgl", "eng"],
+    "country": "ph",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "gma_pinoy_tv",
+    "name": "GMA Pinoy TV",
+    "sources": {
+      "streams": ["https://abslive.akamaized.net/dash/live/2099522/gmapt3/manifest.mpd"],
+      "logo": "https://i.imgur.com/ZOqMJfw.png",
+      "drm": { "7b5d15a7385546768aca9fd505ad5e16": "f534393c84c1a9c17fa36bc3a4380981" }
+    },
+    "languages": ["tgl", "eng"],
+    "country": "ph",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "gma_life_tv",
+    "name": "GMA Life TV",
+    "sources": {
+      "streams": ["https://abslive.akamaized.net/dash/live/2099522/glife3/manifest.mpd"],
+      "logo": "https://p1.hiclipart.com/preview/960/979/640/tv-channel-icons-pack-gma-life-tv-color-png-icon.jpg",
+      "drm": { "5d308ef487f54107b7da758e195ecbd3": "9d4004d4c065dd4b85ad5bd12c35386f" }
+    },
+    "languages": ["tgl", "eng"],
+    "country": "ph",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "gma_news_tv",
+    "name": "GMA News TV",
+    "sources": {
+      "streams": ["https://abslive.akamaized.net/dash/live/2099522/gnews3/manifest.mpd"],
+      "logo": "https://toppng.com/uploads/preview/ma-news-tv-logo-11563045262oxeappsxdb.png",
+      "drm": { "d5d848730e4a4f9b962290039dd2b96b": "c959dc12f1bff5a66d030117fb7e9855" }
+    },
+    "languages": ["tgl", "eng"],
+    "country": "ph",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "astro_golf",
+    "name": "Astro Golf",
+    "sources": {
+      "streams": ["https://linearjitp-playback.astro.com.my/dash-wv/linear/1003/default_ott.mpd"],
+      "logo": "https://i.imgur.com/YvlcPso.png",
+      "drm": { "705bab5e645b6d7c95588b29520f8110": "28639bcfb5cbee8ff9ca398fcf5bfcd0" }
+    },
+    "languages": ["tgl", "eng"],
+    "country": "ph",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "movies_now",
+    "name": "Movies Now",
+    "sources": {
+      "streams": ["https://times-ott-live.akamaized.net/moviesnow_wv_drm/index.mpd"],
+      "logo": "https://i.imgur.com/3BCg3pS.png",
+      "drm": { "40f019b86241d23ef075633fd7f1e927": "058dec845bd340178a388edd104a015e" }
+    },
+    "languages": ["tgl", "eng"],
+    "country": "ph",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "z_cinema_hd",
+    "name": "Z Cinema HD",
+    "sources": {
+      "streams": ["https://linearjitp-playback.astro.com.my/dash-wv/linear/5106/default_ott.mpd"],
+      "logo": "http://linear-poster.astro.com.my/prod/logo/ZeeCinema_2025.png",
+      "drm": { "db96483900762e233aa7830457a0d310": "20f392e5a1021be68fc32bcdb9ec3ad4" }
+    },
+    "languages": ["tgl", "eng"],
+    "country": "ph",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "jeepney_tv",
+    "name": "Jeepney TV",
+    "sources": {
+      "streams": ["https://abslive.akamaized.net/dash/live/2027618/jeepneytv/manifest.mpd"],
+      "logo": "https://i.imgur.com/XETRxUk.png",
+      "drm": { "dc9fec234a5841bb8d06e92042c741ec": "225676f32612dc803cb4d0f950d063d0" }
+    },
+    "languages": ["tgl", "eng"],
+    "country": "ph",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "cbeebies",
+    "name": "Cbeebies",
+    "sources": {
+      "streams": ["https://s2129134.cdn.mytvnet.vn/pkg20/live_dzones/cbb.smil/manifest.mpd"],
+      "logo": "https://freem3u.xyz/static/images/global/bbc-cbeebies.png",
+      "drm": { "cca73a006b4b39a595207ceb5ed9ca0a": "b833d1f40c261ef78896f97e06f80cdc" }
+    },
+    "languages": ["tgl", "eng"],
+    "country": "ph",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "cinemax",
+    "name": "Cinemax",
+    "sources": {
+      "streams": ["https://cri-streamer3.cdn.3bbtv.com:8443/3bb/live/107/107.mpd"],
+      "logo": "https://gigatv.3bbtv.co.th/wp-content/themes/changwattana/assets/channel/107.png",
+      "drm": { "f48caba466394e93b50780f21798787a": "9a074a10db4342e7937076b3e52f6029" }
+    },
+    "languages": ["tgl", "eng"],
+    "country": "ph",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "national_geographic_wild",
+    "name": "National Geographic Wild",
+    "sources": {
+      "streams": ["https://cache07.zapitv.com/live/eds_c2/nat_geo_wild_hd/dash_live_ez/nat_geo_wild_hd.mpd"],
+      "logo": "https://i.imgur.com/9gq2SE9l.png",
+      "drm": { "76f4714902e048e481eb4224d1cf0e66": "ea1d9b76cf4425d20513f8d660ee69e4" }
+    },
+    "languages": ["tgl", "eng"],
+    "country": "ph",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "astro_daebak",
+    "name": "Astro Daebak",
+    "sources": {
+      "streams": ["https://linearjitp-playback.astro.com.my/dash-wv/linear/5211/default_primary.mpd"],
+      "logo": "https://linear-poster.astro.com.my/prod/logo/AstroDaebak.png",
+      "drm": { "4a2285bc4c5593c6ec41e95494f6b510": "b10ab951eab1556c78b410ce0cd6dfef" }
+    },
+    "languages": ["tgl", "eng"],
+    "country": "ph",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "kapamilya_channel",
+    "name": "Kapamilya Channel",
+    "sources": {
+      "streams": ["https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01006-abs-cbn-kapcha-dash-abscbnono/manifest.mpd"],
+      "logo": "https://i.imgur.com/WcYS3S3.png",
+      "drm": { "292dee4236d04054910e9706ee22626b": "b7c5d3220f6eb6e042a2bcb367b5c09b" }
+    },
+    "languages": ["tgl", "eng"],
+    "country": "ph",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "cartoonito",
+    "name": "Cartoonito",
+    "sources": {
+      "streams": ["https://cco-streamer1.cdn.3bbtv.com:8443/3bb/live/302/302.mpd"],
+      "logo": "https://i.imgur.com/x1wehbs.png",
+      "drm": { "ad2371259d34404cb89d54a4dc88dcd3": "1ba155e345c4456ba891cbee9b3e1c4c" }
+    },
+    "languages": ["tgl", "eng"],
+    "country": "ph",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "tlc_asia_feed2",
+    "name": "TLC Asia (Feed 2)",
+    "sources": {
+      "streams": ["https://s7771.cdn.mytvnet.vn/pkg20/live_dzones/tlc.smil/manifest.mpd"],
+      "logo": "http://linear-poster.astro.com.my/prod/logo/TLC_v1.png",
+      "drm": { "b6908629732639ada4814a6208296d9c": "7ca9bf03623f77b5e2f16df0b53f274d" }
+    },
+    "languages": ["tgl", "eng"],
+    "country": "ph",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "discovery_turbo_india",
+    "name": "Discovery Turbo India",
+    "sources": {
+      "streams": ["https://d1g8wgjurz8via.cloudfront.net/bpk-tv/Discoveryturbo2/default/index.mpd"],
+      "logo": "https://static.wikia.nocookie.net/logopedia/images/6/61/Discovery_Turbo_2009.svg/revision/latest?cb=20191130171637",
+      "drm": { "c011525969e44b99a86059dbb3cdf4e8": "6700a5d93203417b8585f7de7dd1a09b" }
+    },
+    "languages": ["tgl", "eng"],
+    "country": "ph",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "korean_drama_active",
+    "name": "Korean Drama Active",
+    "sources": {
+      "streams": ["https://d1g8wgjurz8via.cloudfront.net/bpk-tv/Koreandramas2/default/index.mpd"],
+      "logo": "https://i.imgur.com/fNnbBYC.jpeg",
+      "drm": { "ed197e7253c04946903f03bad9afac91": "99ebb8683ea74b70a9fda1cbdc2cc1b4" }
+    },
+    "languages": ["tgl", "eng"],
+    "country": "ph",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "tlc_india",
+    "name": "TLC India",
+    "sources": {
+      "streams": ["https://d1g8wgjurz8via.cloudfront.net/bpk-tv/Tlc2/default/index.mpd"],
+      "logo": "http://linear-poster.astro.com.my/prod/logo/TLC_v1.png",
+      "drm": { "e48e7373d6be47ecab83a20849f6823e": "513ce07a2ee24ffdbe667eff5a9d46a8" }
+    },
+    "languages": ["tgl", "eng"],
+    "country": "ph",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "animal_planet_hd_india",
+    "name": "Animal Planet HD India",
+    "sources": {
+      "streams": ["https://d1g8wgjurz8via.cloudfront.net/bpk-tv/Animalplanethd2/default/index.mpd"],
+      "logo": "https://i.imgur.com/2eC2VJ9.png",
+      "drm": { "df81f15150f74c799fdde64ef49dfb75": "05794a012ae74d77953f2b9fae6804c7" }
+    },
+    "languages": ["tgl", "eng"],
+    "country": "ph",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "bbc_lifestyle",
+    "name": "BBC Lifestyle",
+    "sources": {
+      "streams": ["https://s7770.cdn.mytvnet.vn/pkg20/live_dzones/bbclifestyle.smil/manifest.mpd"],
+      "logo": "https://freem3u.xyz/static/images/global/bbc-lifestyle.png",
+      "drm": { "58b949986ed13294bc01b0f330abc527": "23e8c5f2fe202906ac2d6554d9527299" }
+    },
+    "languages": ["tgl", "eng"],
+    "country": "ph",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "box_hits",
+    "name": "Box Hits",
+    "sources": {
+      "streams": ["https://livebytsctbu.vtvprime.vn/mean/BOXHIT/manifest.mpd"],
+      "logo": "https://static.wikia.nocookie.net/logos/images/8/86/Box_Hits_3D.png/revision/latest?cb=20230124143723&path-prefix=vi",
+      "drm": { "a7c942778e874d43be92b8d0a0cd11b4": "6d54358306571658ffdb952c6560688b" }
+    },
+    "languages": ["tgl", "eng"],
+    "country": "ph",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "box_movie_1",
+    "name": "Box Movie 1",
+    "sources": {
+      "streams": ["https://livebytsctbu.vtvprime.vn/mean/BM1/manifest.mpd"],
+      "logo": "https://static.wikia.nocookie.net/logos/images/5/55/Box_Movie_1_logo_2023.png/revision/latest?cb=20230515132648&path-prefix=vi",
+      "drm": { "a7c942778e874d43be92b8d0a0cd11b4": "6d54358306571658ffdb952c6560688b" }
+    },
+    "languages": ["tgl", "eng"],
+    "country": "ph",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "hollywood_classics",
+    "name": "Hollywood Classics",
+    "sources": {
+      "streams": ["https://livebytsctbu.vtvprime.vn/mean/HC/manifest.mpd"],
+      "logo": "https://static.wikia.nocookie.net/logos/images/0/08/Hollywood_Classics.png/revision/latest?cb=20230123164105&path-prefix=vi",
+      "drm": { "a7c942778e874d43be92b8d0a0cd11b4": "6d54358306571658ffdb952c6560688b" }
+    },
+    "languages": ["tgl", "eng"],
+    "country": "ph",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "mnx_hd",
+    "name": "MNX HD",
+    "sources": {
+      "streams": ["https://times-ott-live.akamaized.net/mnxhd_wv_drm/index.mpd"],
+      "logo": "https://static.wikia.nocookie.net/logopedia/images/b/b3/MNX_logo.png",
+      "drm": { "40f019b86241d23ef075633fd7f1e927": "058dec845bd340178a388edd104a015e" }
+    },
+    "languages": ["tgl", "eng"],
+    "country": "ph",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "mn_plus",
+    "name": "MN+",
+    "sources": {
+      "streams": ["https://times-ott-live.akamaized.net/mnplus_wv_drm/index.mpd"],
+      "logo": "https://static.wikia.nocookie.net/logopedia/images/5/5c/MN%2B_HD.jpg",
+      "drm": { "40f019b86241d23ef075633fd7f1e927": "058dec845bd340178a388edd104a015e" }
+    },
+    "languages": ["tgl", "eng"],
+    "country": "ph",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "romedy_now",
+    "name": "Romedy Now",
+    "sources": {
+      "streams": ["https://times-ott-live.akamaized.net/romedynow_wv_drm/index.mpd"],
+      "logo": "https://static.wikia.nocookie.net/logopedia/images/7/78/Romedy_Now_2019_Black.jpg",
+      "drm": { "40f019b86241d23ef075633fd7f1e927": "058dec845bd340178a388edd104a015e" }
+    },
+    "languages": ["tgl", "eng"],
+    "country": "ph",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "euronews",
+    "name": "EuroNews",
+    "sources": {
+      "streams": ["https://abslive.akamaized.net/dash/live/2027618/euronews/manifest.mpd"],
+      "logo": "https://i.imgur.com/bBNpuCE.jpeg",
+      "drm": { "9ab8802bff2a49b29518d771b9a9a8bd": "51ecbc7e4dc790904c13cebde5eb46fb" }
+    },
+    "languages": ["tgl", "eng"],
+    "country": "ph",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "eurosport",
+    "name": "EUROSPORT",
+    "sources": {
+      "streams": ["https://cri-streamer3.cdn.3bbtv.com:8443/3bb/live/403/403.mpd"],
+      "logo": "https://static.wikia.nocookie.net/logopedia/images/c/c7/Eurosport_inside.png",
+      "drm": { "30cceb96616646fcb9d0d4337d6b1d67": "636003cec1d74b159b599f8dd7260e97" }
+    },
+    "languages": ["tgl", "eng"],
+    "country": "ph",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "shorts_tv_active",
+    "name": "Shorts TV Active",
+    "sources": {
+      "streams": ["https://d1g8wgjurz8via.cloudfront.net/bpk-tv/Shortstv2/default/manifest.mpd"],
+      "logo": "https://static.wikia.nocookie.net/logopedia/images/6/68/ShortsTV_transparent_logo.png",
+      "drm": { "b994480f788d41ddbc805862ac469416": "78a6a0fc1758483595da7113e58e4467" }
+    },
+    "languages": ["tgl", "eng"],
+    "country": "ph",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "z_cinema_india",
+    "name": "Z Cinema India",
+    "sources": {
+      "streams": ["https://d1g8wgjurz8via.cloudfront.net/bpk-tv/Zeecinemahd/default/manifest.mpd"],
+      "logo": "http://linear-poster.astro.com.my/prod/logo/ZeeCinema_2025.png",
+      "drm": { "f56beaac9f124616872c741c9ce4fa4e": "5d40a903238f4ad98abbed1877d4e3d1" }
+    },
+    "languages": ["tgl", "eng"],
+    "country": "ph",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "woman",
+    "name": "Woman",
+    "sources": {
+      "streams": ["https://livebytsctbu.vtvprime.vn/mean/WO/manifest.mpd"],
+      "logo": "https://static.wikia.nocookie.net/logos/images/1/19/WOMAN_logo.png/revision/latest?cb=20230120034059&path-prefix=vi",
+      "drm": { "a7c942778e874d43be92b8d0a0cd11b4": "6d54358306571658ffdb952c6560688b" }
+    },
+    "languages": ["tgl", "eng"],
+    "country": "ph",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "astro_showtime",
+    "name": "Astro Showtime",
+    "sources": {
+      "streams": ["https://linearjitp-playback.astro.com.my/dash-wv/linear/5145/default_primary.mpd"],
+      "logo": "https://linear-poster.astro.com.my/prod/logo/AstroShowtime.png",
+      "drm": { "699fb82c70a7ec297f33aa4423bab510": "ed12557604838121d996f0d78379caa3" }
+    },
+    "languages": ["tgl", "eng"],
+    "country": "ph",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "astro_fam_time",
+    "name": "Astro FAM Time",
+    "sources": {
+      "streams": ["https://linearjitp-playback.astro.com.my/dash-wv/linear/5186/default_primary.mpd"],
+      "logo": "https://linear-poster.astro.com.my/prod/logo/AstroFAMTime_2026.png",
+      "drm": { "07fa6a9f7fe7806bba9b0e97d0ac5b10": "c336fd7c8bb18d17bf63c9e46032a8ed" }
+    },
+    "languages": ["tgl", "eng"],
+    "country": "ph",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "astro_showcase",
+    "name": "Astro Showcase",
+    "sources": {
+      "streams": ["https://linearjitp-playback.astro.com.my/dash-wv/linear/5054/default_primary.mpd"],
+      "logo": "http://linear-poster.astro.com.my/prod/logo/AstroShowcase_2024.png",
+      "drm": { "b8090c8361cc5cc5c1aac0ec2710de10": "ca0d18538845bae2cb4f4a168036f174" }
+    },
+    "languages": ["tgl", "eng"],
+    "country": "ph",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "cinema_one_ph",
+    "name": "Cinema One PH",
+    "sources": {
+      "streams": ["https://abslive.akamaized.net/dash/live/2027618/c1ph/manifest.mpd"],
+      "logo": "https://static.wikia.nocookie.net/russel/images/9/94/Cinema_One_Logo_2020.png",
+      "drm": { "55eddd1e157e4c3b830866e4679e7032": "525030e984567ba8df0af80660952368" }
+    },
+    "languages": ["tgl", "eng"],
+    "country": "ph",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "jimjam_rsee",
+    "name": "JimJam RSEE",
+    "sources": {
+      "streams": ["https://tvcdn.tv.telia.lt/live/eds/JimJam/DASH_5_CPIX_NPVR/JimJam.mpd"],
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/6/62/JimJam.png",
+      "drm": { "d3b2f20862fa7f361fc703d8b9bcd340": "f849ca1496a4c3eca2394628c08493d1" }
+    },
+    "languages": ["tgl", "eng"],
+    "country": "ph",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "cgtn_documentary",
+    "name": "CGTN Documentary",
+    "sources": {
+      "streams": ["http://linearjitp-playback.astro.com.my/dash-wv/linear/5119/default_primary.mpd"],
+      "logo": "https://linear-poster.astro.com.my/prod/logo/CGTN_DOC.png",
+      "drm": { "5082ef4a1f53079360ed8283bbe05c10": "9a837b648a223d23ff05045972dbb6ae" }
+    },
+    "languages": ["tgl", "eng"],
+    "country": "ph",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "music_box",
+    "name": "Music Box",
+    "sources": {
+      "streams": ["https://livebytsctbu.vtvprime.vn/mean/MUSICBOX/manifest.mpd"],
+      "logo": "https://static.wikia.nocookie.net/logos/images/e/e5/Music_Box_3D.png/revision/latest?cb=20221224124435&path-prefix=vi",
+      "drm": { "2942ed303e0d40c9b99c94c587bbf509": "96cda24109734fb7920d799d58d1a9ae" }
+    },
+    "languages": ["tgl", "eng"],
+    "country": "ph",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "aniplus",
+    "name": "Aniplus",
+    "sources": {
+      "streams": ["https://linearjitp-playback.astro.com.my/dash-wv/linear/5600/default_primary.mpd"],
+      "logo": "https://linear-poster.astro.com.my/prod/logo/Aniplus.png",
+      "drm": { "e9cc552a8a2d46ab05c827b6f3a59b10": "ea5f1c775483efae21247b5c48263735" }
+    },
+    "languages": ["tgl", "eng"],
+    "country": "ph",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "astro_boo",
+    "name": "Astro Boo",
+    "sources": {
+      "streams": ["https://linearjitp-playback.astro.com.my/dash-wv/linear/2407/default_primary.mpd"],
+      "logo": "http://linear-poster.astro.com.my/prod/logo/AstroBoo_2024.png",
+      "drm": { "ea4d51ade01bbf3946e0de973051ba10": "f3266bec607f25879f48640f30f1c888" }
+    },
+    "languages": ["tgl", "eng"],
+    "country": "ph",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "iqiyi_hd",
+    "name": "iQIYI HD",
+    "sources": {
+      "streams": ["https://linearjitp-playback.astro.com.my/dash-wv/linear/1006/default_primary.mpd"],
+      "logo": "http://linear-poster.astro.com.my/prod/logo/IQIYI_2022.png",
+      "drm": { "7ef7e913ce85a1131b27036069169a10": "77d98ed71db7524c27875a09a975f9e6" }
+    },
+    "languages": ["tgl", "eng"],
+    "country": "ph",
+    "isGeoBlocked": false
   }
- 
-
-
- 
-
-
- 
-
-
-
-
-
-
-    
-
-
-
-
- 
-
-
- 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-    
-
- 
-
-
-
-
-
-
-
- 
- 
-
- 
-
-
-
- 
-
-
-
-
-
-
-
-
-
-
-
-
- 
-
-
- 
-
-
 
 
 
