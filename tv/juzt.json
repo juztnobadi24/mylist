@@ -1,0 +1,257 @@
+[
+  {
+    "nanoid": "SMMCTV",
+    "name": "SMMC TV",
+    "sources": {
+      "streams": [
+        "https://startelevisionmmcdi.sanmateocable1.workers.dev/smmctv/alltv-master/live.m3u8"
+      ]
+    },
+    "languages": [
+      "tgl",
+      "eng"
+    ],
+    "country": "ph",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "StarTV",
+    "name": "STAR TELEVISION",
+    "sources": {
+      "streams": [
+        "https://startelevisionph.itunerworldwide.workers.dev/master.live.m3u8"
+      ]
+    },
+    "languages": [
+      "tgl",
+      "eng"
+    ],
+    "country": "ph",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "BigscreenTV",
+    "name": "BIGSCREEN TV",
+    "sources": {
+      "streams": [
+        "https://bigscreentv.itunerworldwide.workers.dev/master.live.m3u8"
+      ]
+    },
+    "languages": [
+      "tgl",
+      "eng"
+    ],
+    "country": "ph",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "PTN",
+    "name": "PTN",
+    "sources": {
+      "streams": [
+        "https://ptnglobal.sanmateocable.workers.dev/master.live.m3u8"
+      ]
+    },
+    "languages": [
+      "tgl",
+      "eng"
+    ],
+    "country": "ph",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "DurianTV",
+    "name": "DURIAN TV",
+    "sources": {
+      "streams": [
+        "https://duriantvph.itunerworldwide.workers.dev/master.live.m3u8"
+      ]
+    },
+    "languages": [
+      "tgl",
+      "eng"
+    ],
+    "country": "ph",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "HypeTV",
+    "name": "HYPE TV",
+    "sources": {
+      "streams": [
+        "https://hypetvphbydtmmbs.itunerworldwide.workers.dev/master.live.m3u8"
+      ]
+    },
+    "languages": [
+      "tgl",
+      "eng"
+    ],
+    "country": "ph",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "DreamTVPH",
+    "name": "DREAM TV PHILIPPINES",
+    "sources": {
+      "streams": [
+        "https://dreamtvph.itunerworldwide.workers.dev/master.live.m3u8"
+      ]
+    },
+    "languages": [
+      "tgl",
+      "eng"
+    ],
+    "country": "ph",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "SinePlus",
+    "name": "SINE PLUS",
+    "sources": {
+      "streams": [
+        "https://sineplusph.itunerworldwide.workers.dev/master.live.m3u8"
+      ]
+    },
+    "languages": [
+      "tgl",
+      "eng"
+    ],
+    "country": "ph",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "StarTVPH",
+    "name": "STAR TV PHILIPPINES",
+    "sources": {
+      "streams": [
+        "https://startvphilippines.itunerworldwide.workers.dev/master.live.m3u8"
+      ]
+    },
+    "languages": [
+      "tgl",
+      "eng"
+    ],
+    "country": "ph",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "AsiaFlixTV",
+    "name": "ASIA FLIX TV",
+    "sources": {
+      "streams": [
+        "https://asiaflixtvph.itunerworldwide.workers.dev/master.live.m3u8"
+      ]
+    },
+    "languages": [
+      "tgl",
+      "eng"
+    ],
+    "country": "ph",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "EpicOneTV",
+    "name": "EPIC ONE TV",
+    "sources": {
+      "streams": [
+        "https://epiconetv.itunerworldwide.workers.dev/master.live.m3u8"
+      ]
+    },
+    "languages": [
+      "tgl",
+      "eng"
+    ],
+    "country": "ph",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "3RSTV",
+    "name": "3RS TV",
+    "sources": {
+      "streams": [
+        "https://3rstv.tonia3305.workers.dev/peanut.m3u8"
+      ]
+    },
+    "languages": [
+      "tgl",
+      "eng"
+    ],
+    "country": "ph",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "3RSSinePinoy",
+    "name": "3RS SINE PINOY",
+    "sources": {
+      "streams": [
+        "https://3rssinepinoy.tonia3305.workers.dev/mochi.m3u8"
+      ]
+    },
+    "languages": [
+      "tgl",
+      "eng"
+    ],
+    "country": "ph",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "3RSMovieBox",
+    "name": "3RS MOVIE BOX",
+    "sources": {
+      "streams": [
+        "https://3rsmoviebox.tonia3305.workers.dev/moon.m3u8"
+      ]
+    },
+    "languages": [
+      "tgl",
+      "eng"
+    ],
+    "country": "ph",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "3RSCartoonMovies",
+    "name": "3RS CARTOON MOVIES",
+    "sources": {
+      "streams": [
+        "https://3rscartoonmovies.tonia3305.workers.dev/kolet.m3u8"
+      ]
+    },
+    "languages": [
+      "tgl",
+      "eng"
+    ],
+    "country": "ph",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "SouthStarTV",
+    "name": "SOUTH STAR TV",
+    "sources": {
+      "streams": [
+        "https://southstartv.itunerworldwide.workers.dev/master.live.m3u8"
+      ]
+    },
+    "languages": [
+      "tgl",
+      "eng"
+    ],
+    "country": "ph",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "JPVTV",
+    "name": "JPV TV",
+    "sources": {
+      "streams": [
+        "https://183.bozztv.com/giatv/giatv-jpvtvph/jpvtvph/chunks.m3u8"
+      ]
+    },
+    "languages": [
+      "tgl",
+      "eng"
+    ],
+    "country": "ph",
+    "isGeoBlocked": false
+  }
+]
