@@ -1247,92 +1247,6 @@
  
 
 
- 
-
-{
-    "nanoid": "k_plus",
-    "name": "K+",
-    "sources": {
-      "streams": ["http://linearjitp-playback.astro.com.my/dash-wv/linear/9983/default_ott.mpd"],
-      "logo": "https://i.imgur.com/Nd9gqA2.png",
-      "drm": { "aa48b28bd723f91214887df6ed9fad10": "b5a3a800848120c843ae0fa68c09c261" }
-    },
-    "languages": ["tgl", "eng"],
-    "country": "ph",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "axn_hd",
-    "name": "AXN HD",
-    "sources": {
-      "streams": ["https://linearjitp-playback.astro.com.my/dash-wv/linear/2303/default_ott.mpd"],
-      "logo": "https://divign0fdw3sv.cloudfront.net/Images/ChannelLogo/contenthub/131_144.png",
-      "drm": { "c24a7811d9ab46b48b746a0e7e269210": "c321afe1689b07d5b7e55bd025c483ce" }
-    },
-    "languages": ["tgl", "eng"],
-    "country": "ph",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "celestial_movies",
-    "name": "Celestial Movies",
-    "sources": {
-      "streams": ["https://linearjitp-playback.astro.com.my/dash-wv/linear/506/default_ott.mpd"],
-      "logo": "https://i.imgur.com/Mb5ssnu.png",
-      "drm": { "c5c1ba26907291afec11a9a78d513410": "361197805d0149c29801946cf2dde67c" }
-    },
-    "languages": ["tgl", "eng"],
-    "country": "ph",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "discovery_asia",
-    "name": "Discovery Asia",
-    "sources": {
-      "streams": ["https://linearjitp-playback.astro.com.my/dash-wv/linear/501/default_ott.mpd"],
-      "logo": "https://static.wikia.nocookie.net/tvfanon6528/images/3/33/Discovery_Asia_%282017-.n.v.%29.png/revision/latest/scale-to-width-down/1200?cb=20180408072813",
-      "drm": { "3ff02fcd80c2e3230c52ae70fe903410": "c3a58ec867cc25829e1fbe8938442553" }
-    },
-    "languages": ["tgl", "eng"],
-    "country": "ph",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "tlc",
-    "name": "TLC",
-    "sources": {
-      "streams": ["https://linearjitp-playback.astro.com.my/dash-wv/linear/2709/default_ott.mpd"],
-      "logo": "https://i.imgur.com/08PRNMO.png",
-      "drm": { "942ec156203b2aca1ddf3498f663c110": "7f5d6c69698ddefcb74553431b2b1c98" }
-    },
-    "languages": ["tgl", "eng"],
-    "country": "ph",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "nickelodeon",
-    "name": "Nickelodeon",
-    "sources": {
-      "streams": ["https://linearjitp-playback.astro.com.my/dash-wv/linear/2511/default_ott.mpd"],
-      "logo": "http://apkip.tv/logos/UK/Nickelodeon.uk.png",
-      "drm": { "d8520e96a1283ab6e5be538474bfa810": "bda5f7bbc1e44096f779a0619fe9881f" }
-    },
-    "languages": ["tgl", "eng"],
-    "country": "ph",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "cnbc_asia",
-    "name": "CNBC Asia",
-    "sources": {
-      "streams": ["https://linearjitp-playback.astro.com.my/dash-wv/linear/900/default_ott.mpd"],
-      "logo": "https://i.imgur.com/gvfnucC.png",
-      "drm": { "c3a38f1340531759a1ca97bc5d80c810": "602827a870d49862d1a23f2912957b4c" }
-    },
-    "languages": ["tgl", "eng"],
-    "country": "ph",
-    "isGeoBlocked": false
-  },
   {
     "nanoid": "adult_swim",
     "name": "Adult Swim",
@@ -1342,7 +1256,7 @@
       "drm": { "cc26110bb0d29d0e4452d42602846080": "4a2e5782e26a3e2d7dd0431205c14518" }
     },
     "languages": ["tgl", "eng"],
-    "country": "ph",
+    "country": "us",
     "isGeoBlocked": false
   },
   {
@@ -1354,7 +1268,7 @@
       "drm": { "6f0aeae5779f1dcaef23f0bfbc828220": "7bcef3cf93de00e3daeb190d15b1ec05" }
     },
     "languages": ["tgl", "eng"],
-    "country": "ph",
+    "country": "us",
     "isGeoBlocked": false
   },
   {
@@ -1366,7 +1280,7 @@
       "drm": { "be9caaa813c5305e761c66ac63645901": "3d40f2990ec5362ca5be3a3c9bb8f8b4" }
     },
     "languages": ["tgl", "eng"],
-    "country": "ph",
+    "country": "us",
     "isGeoBlocked": false
   },
   {
@@ -1381,18 +1295,7 @@
     "country": "ph",
     "isGeoBlocked": false
   },
-  {
-    "nanoid": "w_sport",
-    "name": "W-Sport",
-    "sources": {
-      "streams": ["https://linearjitp-playback.astro.com.my/dash-wv/linear/5060/default_ott.mpd"],
-      "logo": "https://i.imgur.com/ZP44cPH.png",
-      "drm": { "010cbb9cf1a01ead38070730d38bc710": "9cd5c0d1e54c22e035d88dd3c1dfc84c" }
-    },
-    "languages": ["tgl", "eng"],
-    "country": "ph",
-    "isGeoBlocked": false
-  },
+ 
   {
     "nanoid": "bein_sports_1",
     "name": "Bein Sports 1",
@@ -1402,7 +1305,7 @@
       "drm": { "335dad778109954503dcbb21dc92015f": "24bfd75d436cbf73168a2a2dccd40281" }
     },
     "languages": ["tgl", "eng"],
-    "country": "ph",
+    "country": "us",
     "isGeoBlocked": false
   },
   {
@@ -1414,7 +1317,7 @@
       "drm": { "0b42be2664d7e811d04f3e504e0924c5": "ae24090123b8c72ac5404dc152847cb8" }
     },
     "languages": ["tgl", "eng"],
-    "country": "ph",
+    "country": "us",
     "isGeoBlocked": false
   },
   {
@@ -1426,45 +1329,12 @@
       "drm": { "7995c724a13748ed970840a8ab5bb9b3": "67bdaf1e2175b9ff682fcdf0e2354b1e" }
     },
     "languages": ["tgl", "eng"],
-    "country": "ph",
+    "country": "us",
     "isGeoBlocked": false
   },
-  {
-    "nanoid": "bein_sports_3",
-    "name": "Bein Sports 3",
-    "sources": {
-      "streams": ["https://linearjitp-playback.astro.com.my/dash-wv/linear/2705/default_ott.mpd"],
-      "logo": "https://divign0fdw3sv.cloudfront.net/Images/ChannelLogo/contenthub/313_144.png",
-      "drm": { "20c884ef8ed26b2762f8b1a78f2d1910": "042a21bf236ca729b1e343ed6e0a6337" }
-    },
-    "languages": ["tgl", "eng"],
-    "country": "ph",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "abc_australia",
-    "name": "ABC Australia",
-    "sources": {
-      "streams": ["https://linearjitp-playback.astro.com.my/dash-wv/linear/5075/default_ott.mpd"],
-      "logo": "https://i.imgur.com/kVVax44.png",
-      "drm": { "6a9fcc2f94258cee0f2108687c42e710": "99bd7c1ff2391244b4e40e08bef1109d" }
-    },
-    "languages": ["tgl", "eng"],
-    "country": "ph",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "celestial_classic_movies",
-    "name": "Celestial Classic Movies",
-    "sources": {
-      "streams": ["https://linearjitp-playback.astro.com.my/dash-wv/linear/100/default_ott.mpd"],
-      "logo": "https://i.imgur.com/Ira8Sqc.png",
-      "drm": { "a642dd4bf3ea782e19202adefb604b10": "3f59355e15eed1bb219ea1687d55cfbb" }
-    },
-    "languages": ["tgl", "eng"],
-    "country": "ph",
-    "isGeoBlocked": false
-  },
+ 
+ 
+ 
   {
     "nanoid": "gma_pinoy_tv",
     "name": "GMA Pinoy TV",
@@ -1501,18 +1371,7 @@
     "country": "ph",
     "isGeoBlocked": false
   },
-  {
-    "nanoid": "astro_golf",
-    "name": "Astro Golf",
-    "sources": {
-      "streams": ["https://linearjitp-playback.astro.com.my/dash-wv/linear/1003/default_ott.mpd"],
-      "logo": "https://i.imgur.com/YvlcPso.png",
-      "drm": { "705bab5e645b6d7c95588b29520f8110": "28639bcfb5cbee8ff9ca398fcf5bfcd0" }
-    },
-    "languages": ["tgl", "eng"],
-    "country": "ph",
-    "isGeoBlocked": false
-  },
+ 
   {
     "nanoid": "movies_now",
     "name": "Movies Now",
@@ -1522,21 +1381,10 @@
       "drm": { "40f019b86241d23ef075633fd7f1e927": "058dec845bd340178a388edd104a015e" }
     },
     "languages": ["tgl", "eng"],
-    "country": "ph",
+    "country": "us",
     "isGeoBlocked": false
   },
-  {
-    "nanoid": "z_cinema_hd",
-    "name": "Z Cinema HD",
-    "sources": {
-      "streams": ["https://linearjitp-playback.astro.com.my/dash-wv/linear/5106/default_ott.mpd"],
-      "logo": "http://linear-poster.astro.com.my/prod/logo/ZeeCinema_2025.png",
-      "drm": { "db96483900762e233aa7830457a0d310": "20f392e5a1021be68fc32bcdb9ec3ad4" }
-    },
-    "languages": ["tgl", "eng"],
-    "country": "ph",
-    "isGeoBlocked": false
-  },
+ 
   {
     "nanoid": "jeepney_tv",
     "name": "Jeepney TV",
@@ -1570,33 +1418,11 @@
       "drm": { "f48caba466394e93b50780f21798787a": "9a074a10db4342e7937076b3e52f6029" }
     },
     "languages": ["tgl", "eng"],
-    "country": "ph",
+    "country": "us",
     "isGeoBlocked": false
   },
-  {
-    "nanoid": "national_geographic_wild",
-    "name": "National Geographic Wild",
-    "sources": {
-      "streams": ["https://cache07.zapitv.com/live/eds_c2/nat_geo_wild_hd/dash_live_ez/nat_geo_wild_hd.mpd"],
-      "logo": "https://i.imgur.com/9gq2SE9l.png",
-      "drm": { "76f4714902e048e481eb4224d1cf0e66": "ea1d9b76cf4425d20513f8d660ee69e4" }
-    },
-    "languages": ["tgl", "eng"],
-    "country": "ph",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "astro_daebak",
-    "name": "Astro Daebak",
-    "sources": {
-      "streams": ["https://linearjitp-playback.astro.com.my/dash-wv/linear/5211/default_primary.mpd"],
-      "logo": "https://linear-poster.astro.com.my/prod/logo/AstroDaebak.png",
-      "drm": { "4a2285bc4c5593c6ec41e95494f6b510": "b10ab951eab1556c78b410ce0cd6dfef" }
-    },
-    "languages": ["tgl", "eng"],
-    "country": "ph",
-    "isGeoBlocked": false
-  },
+ 
+ 
   {
     "nanoid": "kapamilya_channel",
     "name": "Kapamilya Channel",
@@ -1618,7 +1444,7 @@
       "drm": { "ad2371259d34404cb89d54a4dc88dcd3": "1ba155e345c4456ba891cbee9b3e1c4c" }
     },
     "languages": ["tgl", "eng"],
-    "country": "ph",
+    "country": "us",
     "isGeoBlocked": false
   },
   {
@@ -1642,7 +1468,7 @@
       "drm": { "c011525969e44b99a86059dbb3cdf4e8": "6700a5d93203417b8585f7de7dd1a09b" }
     },
     "languages": ["tgl", "eng"],
-    "country": "ph",
+    "country": "in",
     "isGeoBlocked": false
   },
   {
@@ -1654,7 +1480,7 @@
       "drm": { "ed197e7253c04946903f03bad9afac91": "99ebb8683ea74b70a9fda1cbdc2cc1b4" }
     },
     "languages": ["tgl", "eng"],
-    "country": "ph",
+    "country": "kr",
     "isGeoBlocked": false
   },
   {
@@ -1666,7 +1492,7 @@
       "drm": { "e48e7373d6be47ecab83a20849f6823e": "513ce07a2ee24ffdbe667eff5a9d46a8" }
     },
     "languages": ["tgl", "eng"],
-    "country": "ph",
+    "country": "in",
     "isGeoBlocked": false
   },
   {
@@ -1678,7 +1504,7 @@
       "drm": { "df81f15150f74c799fdde64ef49dfb75": "05794a012ae74d77953f2b9fae6804c7" }
     },
     "languages": ["tgl", "eng"],
-    "country": "ph",
+    "country": "in",
     "isGeoBlocked": false
   },
   {
@@ -1690,7 +1516,7 @@
       "drm": { "58b949986ed13294bc01b0f330abc527": "23e8c5f2fe202906ac2d6554d9527299" }
     },
     "languages": ["tgl", "eng"],
-    "country": "ph",
+    "country": "us",
     "isGeoBlocked": false
   },
   {
@@ -1702,7 +1528,7 @@
       "drm": { "a7c942778e874d43be92b8d0a0cd11b4": "6d54358306571658ffdb952c6560688b" }
     },
     "languages": ["tgl", "eng"],
-    "country": "ph",
+    "country": "us",
     "isGeoBlocked": false
   },
   {
@@ -1714,7 +1540,7 @@
       "drm": { "a7c942778e874d43be92b8d0a0cd11b4": "6d54358306571658ffdb952c6560688b" }
     },
     "languages": ["tgl", "eng"],
-    "country": "ph",
+    "country": "us",
     "isGeoBlocked": false
   },
   {
@@ -1726,7 +1552,7 @@
       "drm": { "a7c942778e874d43be92b8d0a0cd11b4": "6d54358306571658ffdb952c6560688b" }
     },
     "languages": ["tgl", "eng"],
-    "country": "ph",
+    "country": "us",
     "isGeoBlocked": false
   },
   {
@@ -1738,7 +1564,7 @@
       "drm": { "40f019b86241d23ef075633fd7f1e927": "058dec845bd340178a388edd104a015e" }
     },
     "languages": ["tgl", "eng"],
-    "country": "ph",
+    "country": "us",
     "isGeoBlocked": false
   },
   {
@@ -1750,7 +1576,7 @@
       "drm": { "40f019b86241d23ef075633fd7f1e927": "058dec845bd340178a388edd104a015e" }
     },
     "languages": ["tgl", "eng"],
-    "country": "ph",
+    "country": "us",
     "isGeoBlocked": false
   },
   {
@@ -1762,7 +1588,7 @@
       "drm": { "40f019b86241d23ef075633fd7f1e927": "058dec845bd340178a388edd104a015e" }
     },
     "languages": ["tgl", "eng"],
-    "country": "ph",
+    "country": "us",
     "isGeoBlocked": false
   },
   {
@@ -1774,7 +1600,7 @@
       "drm": { "9ab8802bff2a49b29518d771b9a9a8bd": "51ecbc7e4dc790904c13cebde5eb46fb" }
     },
     "languages": ["tgl", "eng"],
-    "country": "ph",
+    "country": "eu",
     "isGeoBlocked": false
   },
   {
@@ -1786,7 +1612,7 @@
       "drm": { "30cceb96616646fcb9d0d4337d6b1d67": "636003cec1d74b159b599f8dd7260e97" }
     },
     "languages": ["tgl", "eng"],
-    "country": "ph",
+    "country": "us",
     "isGeoBlocked": false
   },
   {
@@ -1798,7 +1624,7 @@
       "drm": { "b994480f788d41ddbc805862ac469416": "78a6a0fc1758483595da7113e58e4467" }
     },
     "languages": ["tgl", "eng"],
-    "country": "ph",
+    "country": "in",
     "isGeoBlocked": false
   },
   {
@@ -1810,7 +1636,7 @@
       "drm": { "f56beaac9f124616872c741c9ce4fa4e": "5d40a903238f4ad98abbed1877d4e3d1" }
     },
     "languages": ["tgl", "eng"],
-    "country": "ph",
+    "country": "in",
     "isGeoBlocked": false
   },
   {
@@ -1822,45 +1648,12 @@
       "drm": { "a7c942778e874d43be92b8d0a0cd11b4": "6d54358306571658ffdb952c6560688b" }
     },
     "languages": ["tgl", "eng"],
-    "country": "ph",
+    "country": "us",
     "isGeoBlocked": false
   },
-  {
-    "nanoid": "astro_showtime",
-    "name": "Astro Showtime",
-    "sources": {
-      "streams": ["https://linearjitp-playback.astro.com.my/dash-wv/linear/5145/default_primary.mpd"],
-      "logo": "https://linear-poster.astro.com.my/prod/logo/AstroShowtime.png",
-      "drm": { "699fb82c70a7ec297f33aa4423bab510": "ed12557604838121d996f0d78379caa3" }
-    },
-    "languages": ["tgl", "eng"],
-    "country": "ph",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "astro_fam_time",
-    "name": "Astro FAM Time",
-    "sources": {
-      "streams": ["https://linearjitp-playback.astro.com.my/dash-wv/linear/5186/default_primary.mpd"],
-      "logo": "https://linear-poster.astro.com.my/prod/logo/AstroFAMTime_2026.png",
-      "drm": { "07fa6a9f7fe7806bba9b0e97d0ac5b10": "c336fd7c8bb18d17bf63c9e46032a8ed" }
-    },
-    "languages": ["tgl", "eng"],
-    "country": "ph",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "astro_showcase",
-    "name": "Astro Showcase",
-    "sources": {
-      "streams": ["https://linearjitp-playback.astro.com.my/dash-wv/linear/5054/default_primary.mpd"],
-      "logo": "http://linear-poster.astro.com.my/prod/logo/AstroShowcase_2024.png",
-      "drm": { "b8090c8361cc5cc5c1aac0ec2710de10": "ca0d18538845bae2cb4f4a168036f174" }
-    },
-    "languages": ["tgl", "eng"],
-    "country": "ph",
-    "isGeoBlocked": false
-  },
+
+
+
   {
     "nanoid": "cinema_one_ph",
     "name": "Cinema One PH",
@@ -1882,21 +1675,10 @@
       "drm": { "d3b2f20862fa7f361fc703d8b9bcd340": "f849ca1496a4c3eca2394628c08493d1" }
     },
     "languages": ["tgl", "eng"],
-    "country": "ph",
+    "country": "us",
     "isGeoBlocked": false
   },
-  {
-    "nanoid": "cgtn_documentary",
-    "name": "CGTN Documentary",
-    "sources": {
-      "streams": ["http://linearjitp-playback.astro.com.my/dash-wv/linear/5119/default_primary.mpd"],
-      "logo": "https://linear-poster.astro.com.my/prod/logo/CGTN_DOC.png",
-      "drm": { "5082ef4a1f53079360ed8283bbe05c10": "9a837b648a223d23ff05045972dbb6ae" }
-    },
-    "languages": ["tgl", "eng"],
-    "country": "ph",
-    "isGeoBlocked": false
-  },
+
   {
     "nanoid": "music_box",
     "name": "Music Box",
@@ -1906,43 +1688,7 @@
       "drm": { "2942ed303e0d40c9b99c94c587bbf509": "96cda24109734fb7920d799d58d1a9ae" }
     },
     "languages": ["tgl", "eng"],
-    "country": "ph",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "aniplus",
-    "name": "Aniplus",
-    "sources": {
-      "streams": ["https://linearjitp-playback.astro.com.my/dash-wv/linear/5600/default_primary.mpd"],
-      "logo": "https://linear-poster.astro.com.my/prod/logo/Aniplus.png",
-      "drm": { "e9cc552a8a2d46ab05c827b6f3a59b10": "ea5f1c775483efae21247b5c48263735" }
-    },
-    "languages": ["tgl", "eng"],
-    "country": "ph",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "astro_boo",
-    "name": "Astro Boo",
-    "sources": {
-      "streams": ["https://linearjitp-playback.astro.com.my/dash-wv/linear/2407/default_primary.mpd"],
-      "logo": "http://linear-poster.astro.com.my/prod/logo/AstroBoo_2024.png",
-      "drm": { "ea4d51ade01bbf3946e0de973051ba10": "f3266bec607f25879f48640f30f1c888" }
-    },
-    "languages": ["tgl", "eng"],
-    "country": "ph",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "iqiyi_hd",
-    "name": "iQIYI HD",
-    "sources": {
-      "streams": ["https://linearjitp-playback.astro.com.my/dash-wv/linear/1006/default_primary.mpd"],
-      "logo": "http://linear-poster.astro.com.my/prod/logo/IQIYI_2022.png",
-      "drm": { "7ef7e913ce85a1131b27036069169a10": "77d98ed71db7524c27875a09a975f9e6" }
-    },
-    "languages": ["tgl", "eng"],
-    "country": "ph",
+    "country": "us",
     "isGeoBlocked": false
   }
 
