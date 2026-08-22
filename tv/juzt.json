@@ -253,5 +253,240 @@
     ],
     "country": "ph",
     "isGeoBlocked": false
+  },
+
+
+
+
+
+  {
+    "nanoid": "cg_hitsnow",
+    "name": "Hits Now",
+    "sources": {
+      "streams": ["https://ucdn.mediaquest.com.ph/bpk-tv/cg_hitsnow/default/index.mpd"],
+      "logo": "https://qp-pldt-image-resizer-cloud-prod.akamaized.net/image/68C2D95A-A2A4-4C2B-93BE-41893C61210C/0-16x9.jpg?width=1980",
+      "drm": { "24a8e6917c534d809f165b3e6a2d9047": "183f05bcb80e9cfcb613b8c767777f27" }
+    },
+    "languages": ["tgl", "eng"],
+    "country": "ph",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "cg_hbohd",
+    "name": "HBO HD",
+    "sources": {
+      "streams": ["https://ucdn.mediaquest.com.ph/bpk-tv/cg_hbohd/default/index.mpd"],
+      "logo": "https://qp-pldt-image-resizer-cloud-prod.akamaized.net/image/B741DD7A-A7F8-4F8A-A549-9EF411020F9D/0-16x9.jpg?width=1980",
+      "drm": { "d7f3c8215a944e068b176c9d2a5f3048": "93c0a798243d6443864d1a7ff3e42c05" }
+    },
+    "languages": ["tgl", "eng"],
+    "country": "ph",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "tvmaria_prd",
+    "name": "TV Maria",
+    "sources": {
+      "streams": ["https://ucdn.mediaquest.com.ph/bpk-tv/tvmaria_prd/default/index.mpd"],
+      "logo": "https://qp-pldt-image-resizer-cloud-prod.akamaized.net/image/2C55AD7F-3589-48DA-BEC4-005200215975/0-16x9.jpg?width=1980",
+      "drm": { "6a2d9f815c744e30b9168f3a7d2c5049": "fb07ec8ca16ffdb8b8a045fa4c8aac74" }
+    },
+    "languages": ["tgl", "eng"],
+    "country": "ph",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "cg_hbofam",
+    "name": "HBO Family",
+    "sources": {
+      "streams": ["https://ucdn.mediaquest.com.ph/bpk-tv/cg_hbofam/default/index.mpd"],
+      "logo": "https://qp-pldt-image-resizer-cloud-prod.akamaized.net/image/62F1A4ED-EB56-49DF-912D-0A2388131772/0-16x9.jpg?width=1980",
+      "drm": { "c6e4b9218f534a709d165c3a7e2f8048": "87c0e7cf73324aea32dada7b5f33063d" }
+    },
+    "languages": ["tgl", "eng"],
+    "country": "ph",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "cg_cinemax",
+    "name": "Cinemax",
+    "sources": {
+      "streams": ["https://ucdn.mediaquest.com.ph/bpk-tv/cg_cinemax/default/index.mpd"],
+      "logo": "https://qp-pldt-image-resizer-cloud-prod.akamaized.net/image/BC3C51E7-F1A5-46DE-979D-65DC483AE59C/0-16x9.jpg?width=1980",
+      "drm": { "d7a9c5215e364b809f148c2d6a7e3045": "c92a3b4a7fe9fab97c130468260b963f" }
+    },
+    "languages": ["tgl", "eng"],
+    "country": "ph",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "lotusmacau_prd",
+    "name": "Lotus Macau",
+    "sources": {
+      "streams": ["https://ucdn.mediaquest.com.ph/bpk-tv/lotusmacau_prd/default/index.mpd"],
+      "logo": "https://qp-pldt-image-resizer-cloud-prod.akamaized.net/image/C6AB65CE-37A0-4040-ABA7-021C669DBEE1/0-16x9.jpg?width=1980",
+      "drm": { "e2c9a5748b314f60a9276d5e3c1f8042": "c845cc41e3826b6d880b802911eb43f9" }
+    },
+    "languages": ["tgl", "eng"],
+    "country": "ph",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "cg_hbosign",
+    "name": "HBO Signature",
+    "sources": {
+      "streams": ["https://ucdn.mediaquest.com.ph/bpk-tv/cg_hbosign/default/index.mpd"],
+      "logo": "https://qp-pldt-image-resizer-cloud-prod.akamaized.net/image/D5127959-34E4-41B2-AA80-CE74DDC2C3C4/0-16x9.jpg?width=1980",
+      "drm": { "74d8f5916c234b80a9179e5d3c7a2046": "f8d2753ff54579efc01d3373acf21f96" }
+    },
+    "languages": ["tgl", "eng"],
+    "country": "ph",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "cg_hbohits",
+    "name": "HBO Hits",
+    "sources": {
+      "streams": ["https://ucdn.mediaquest.com.ph/bpk-tv/cg_hbohits/default/index.mpd"],
+      "logo": "https://qp-pldt-image-resizer-cloud-prod.akamaized.net/image/CEE83EE5-D870-4B3C-9339-ACA7FF4020D0/0-16x9.jpg?width=1980",
+      "drm": { "3e8c5a917d424f06b2196a5c9e2d8043": "516c47ccef00a12421d9805c8c1c6c1d" }
+    },
+    "languages": ["tgl", "eng"],
+    "country": "ph",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "cg_tvnmovie",
+    "name": "TVN Movie",
+    "sources": {
+      "streams": ["https://ucdn.mediaquest.com.ph/bpk-tv/cg_tvnmovie/default/index.mpd"],
+      "logo": "https://qp-pldt-image-resizer-cloud-prod.akamaized.net/image/C5298B63-6A6F-4CEC-8AC7-07B482EFA587/0-16x9.jpg?width=1980",
+      "drm": { "e6c9a4215d734f608b197c3e2a5d9048": "ec695ab203cb2258db220b3863e2a7ee" }
+    },
+    "languages": ["tgl", "eng"],
+    "country": "ph",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "cg_dreamworktag",
+    "name": "DreamWorks",
+    "sources": {
+      "streams": ["https://ucdn.mediaquest.com.ph/bpk-tv/cg_dreamworktag/default/index.mpd"],
+      "logo": "https://qp-pldt-image-resizer-cloud-prod.akamaized.net/image/40E328E7-FE69-4287-86EA-FA942A7EA302/0-16x9.jpg?width=1980",
+      "drm": { "6f9c3a218d454b70a2187e5c3d6f9042": "337ca7b74b462dd1ba7441553614538a" }
+    },
+    "languages": ["tgl", "eng"],
+    "country": "ph",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "cg_tvnpre",
+    "name": "TVN Premier",
+    "sources": {
+      "streams": ["https://ucdn.mediaquest.com.ph/bpk-tv/cg_tvnpre/default/index.mpd"],
+      "logo": "https://qp-pldt-image-resizer-cloud-prod.akamaized.net/image/66B5278C-75EA-4D93-AD2B-A5822A0F1056/0-16x9.jpg?width=1980",
+      "drm": { "3a7f9c615d824e40a9168c5b2d7f3049": "2bc91eced1660ecf88299a42e4c0cd91" }
+    },
+    "languages": ["tgl", "eng"],
+    "country": "ph",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "cg_tagalogmovie",
+    "name": "Tagalog Movie Channel",
+    "sources": {
+      "streams": ["https://ucdn.mediaquest.com.ph/bpk-tv/cg_tagalogmovie/default/index.mpd"],
+      "logo": "https://qp-pldt-image-resizer-cloud-prod.akamaized.net/image/A9E09C52-721F-4316-ABB9-35EF145B69C0/0-16x9.jpg?width=1980",
+      "drm": { "27f6c4818a534d09b2169e5c7a3f6048": "fbd8e319511ff5a1593f5b68da7b81cd" }
+    },
+    "languages": ["tgl", "eng"],
+    "country": "ph",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "kapatid_hd",
+    "name": "Kapatid",
+    "sources": {
+      "streams": ["https://ucdn.mediaquest.com.ph/bpk-tv/kapatid_hd/default/index.mpd"],
+      "logo": "https://qp-pldt-image-resizer-cloud-prod.akamaized.net/image/F222CD8E-81E5-4D77-AC2F-86E7129C2DD7/0-16x9.jpg?width=1980",
+      "drm": { "8f7a2c913d6b4e5a9f127c8d4e6a1b90": "a73d3d1211fb23084c62572706f45397" }
+    },
+    "languages": ["tgl", "eng"],
+    "country": "ph",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "globaltrekker",
+    "name": "Global Trekker",
+    "sources": {
+      "streams": ["https://ucdn.mediaquest.com.ph/bpk-tv/globaltrekker/default/index.mpd"],
+      "logo": "https://qp-pldt-image-resizer-cloud-prod.akamaized.net/image/09A671F2-39E7-47AF-BC9B-53AB53BC7FD0/0-16x9.jpg?width=1980",
+      "drm": { "e4b8d2916a534f709c187d3e5a2f6049": "85d67d8b52caf380c82dc45b07f26f69" }
+    },
+    "languages": ["tgl", "eng"],
+    "country": "ph",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "cgtn",
+    "name": "CGTN",
+    "sources": {
+      "streams": ["https://ucdn.mediaquest.com.ph/bpk-tv/cgtn/default/index.mpd"],
+      "logo": "https://qp-pldt-image-resizer-cloud-prod.akamaized.net/image/DEFC81EE-883B-446F-BD47-21F5B7FE0730/0-16x9.jpg?width=1980",
+      "drm": { "f2a7d6318c544b099e216d5f3a7c8042": "1abff1626a5403fa2ea8964c2f3b9c1d" }
+    },
+    "languages": ["tgl", "eng"],
+    "country": "ph",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "cgnl_nba",
+    "name": "NBA TV",
+    "sources": {
+      "streams": ["https://ucdn.mediaquest.com.ph/bpk-tv/cgnl_nba/default/index.mpd"],
+      "logo": "https://qp-pldt-image-resizer-cloud-prod.akamaized.net/image/3327FF64-3E52-42DE-B516-4629BFABA8C7/0-16x9.jpg?width=1980",
+      "drm": { "2f7c9a615d834e40b2188a6d3c7f9042": "41d2ade5ff1798859420e925d5d2080d" }
+    },
+    "languages": ["tgl", "eng"],
+    "country": "ph",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "tv5vibetv",
+    "name": "Vibe TV - TV5",
+    "sources": {
+      "streams": ["https://ucdn.mediaquest.com.ph/bpk-tv/tv5_hd/default1/index.mpd"],
+      "logo": "https://qp-pldt-image-resizer-cloud-prod.akamaized.net/image/726AB804-66DE-4684-A455-ABD1683114CF/0-16x9.jpg?width=1980",
+      "drm": { "9c3e7a516d824f04a9175b8c2e3d7040": "524a9c2cec98272f71c347345a3fd12e" }
+    },
+    "languages": ["tgl", "eng"],
+    "country": "ph",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "tv5",
+    "name": "TV5",
+    "sources": {
+      "streams": ["https://ucdn.mediaquest.com.ph/bpk-tv/tv5_hd/default1/index.mpd"],
+      "logo": "https://qp-pldt-image-resizer-cloud-prod.akamaized.net/image/E55A97A2-C9E1-11EC-9D64-0242AC120002/0-16x9.jpg?width=1980",
+      "drm": { "9c3e7a516d824f04a9175b8c2e3d7040": "524a9c2cec98272f71c347345a3fd12e" }
+    },
+    "languages": ["tgl", "eng"],
+    "country": "ph",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "cartoonnetworkhd",
+    "name": "Cartoon Network HD",
+    "sources": {
+      "streams": ["https://ucdn.mediaquest.com.ph/bpk-tv/cartoonnetworkhd/default/index.mpd"],
+      "logo": "https://qp-pldt-image-resizer-cloud-prod.akamaized.net/image/E55A51FC-C9E1-11EC-9D64-0242AC120002/0-16x9.jpg?width=1980",
+      "drm": { "53c8e6914d724f30a9168b5e2c7d1043": "1e17afbdfff786533796780f3f04aa67" }
+    },
+    "languages": ["tgl", "eng"],
+    "country": "ph",
+    "isGeoBlocked": false
   }
+
+  
 ]
