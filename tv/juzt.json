@@ -11,6 +11,42 @@
     "country": "ph",
     "isGeoBlocked": false
   },
+      {
+    "nanoid": "hbo_family",
+    "name": "HBO Family",
+    "sources": {
+      "streams": ["https://cco-streamer1.cdn.3bbtv.com:8443/3bb/live/106/106.mpd"],
+      "logo": "http://linear-poster.astro.com.my/prod/logo/HBO_Family.png",
+      "drm": { "07b138f30ad3441ca5a2f476e550af25": "826ee4deef4b45cfafd5f79a591b15c6" }
+    },
+    "languages": ["tgl", "eng"],
+    "country": "ph",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "dmax",
+    "name": "DMAX",
+    "sources": {
+      "streams": ["https://s7771.cdn.mytvnet.vn/pkg20/live_dzones/dmax.smil/manifest.mpd"],
+      "logo": "http://linear-poster.astro.com.my/prod/logo/DMAX_v1.png",
+      "drm": { "53b26f904ae03a20b56477cfb9c5dca2": "0c64ccfb978e7390bd33344075492aec" }
+    },
+    "languages": ["tgl", "eng"],
+    "country": "ph",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "hbo_asia",
+    "name": "HBO Asia",
+    "sources": {
+      "streams": ["https://s7771.cdn.mytvnet.vn/pkg20/live_dzones/hbo.smil/manifest.mpd"],
+      "logo": "http://linear-poster.astro.com.my/prod/logo/HBO_v1.png",
+      "drm": { "09ddfe3d63863cafaeb79d0546b098ab": "3de0f38dcf014827dfd5bec38743c6a2" }
+    },
+    "languages": ["tgl", "eng"],
+    "country": "ph",
+    "isGeoBlocked": false
+  },
     {
     "nanoid": "cg_animal_planet_sd",
     "name": "Animal Planet",
