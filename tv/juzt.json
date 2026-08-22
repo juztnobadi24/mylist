@@ -471,7 +471,672 @@
     "languages": ["tgl", "eng"],
     "country": "us",
     "isGeoBlocked": false
+  },
+
+
+
+  {
+    "nanoid": "cg_cnnhd",
+    "name": "CNN",
+    "sources": {
+      "streams": ["https://ucdn.mediaquest.com.ph/bpk-tv/cg_cnnhd/default/index.mpd"],
+      "logo": "https://i.imgur.com/vkJfHaP.png",
+      "drm": { "1d9f6b828c454a17b2395e7d3f90a621": "c5776d83cbf50c9354f27b1c830e1996" }
+    },
+    "languages": ["tgl", "eng"],
+    "country": "ph",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "cg_a2z",
+    "name": "A2Z",
+    "sources": {
+      "streams": ["https://ucdn.mediaquest.com.ph/bpk-tv/cg_a2z/default/index.mpd"],
+      "logo": "https://qp-pldt-image-resizer-cloud-prod.akamaized.net/image/E55A5580-C9E1-11EC-9D64-0242AC120002/0-16x9.jpg?width=1980",
+      "drm": { "f3a8c9126e544d809b312c7f5a8e6140": "43f5361983896b47ff01b4f77c5dbf3f" }
+    },
+    "languages": ["tgl", "eng"],
+    "country": "ph",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "cg_dreamworks_hd1",
+    "name": "DreamWorks HD",
+    "sources": {
+      "streams": ["https://ucdn.mediaquest.com.ph/bpk-tv/cg_dreamworks_hd1/default/index.mpd"],
+      "logo": "https://qp-pldt-image-resizer-cloud-prod.akamaized.net/image/E55A5698-C9E1-11EC-9D64-0242AC120002/0-16x9.jpg?width=1980",
+      "drm": { "1f7c9a425d864e30b2198a3c6f7d5041": "b392ee3cd42686a8cff3070eef614745" }
+    },
+    "languages": ["tgl", "eng"],
+    "country": "ph",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "cg_animal_planet_sd",
+    "name": "Animal Planet",
+    "sources": {
+      "streams": ["https://ucdn.mediaquest.com.ph/bpk-tv/cg_animal_planet_sd/default/index.mpd"],
+      "logo": "https://qp-pldt-image-resizer-cloud-prod.akamaized.net/image/E55A57B0-C9E1-11EC-9D64-0242AC120002/0-16x9.jpg?width=1980",
+      "drm": { "3c8e5a927d414b069f236a5c8e1d7049": "a9b9198bf7b116b30492aea4dc471122" }
+    },
+    "languages": ["tgl", "eng"],
+    "country": "ph",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "cg_spotvhd",
+    "name": "SPOTV HD",
+    "sources": {
+      "streams": ["https://ucdn.mediaquest.com.ph/bpk-tv/cg_spotvhd/default/index.mpd"],
+      "logo": "https://qp-pldt-image-resizer-cloud-prod.akamaized.net/image/E55A5BC0-C9E1-11EC-9D64-0242AC120002/0-16x9.jpg?width=1980",
+      "drm": { "c5e8a3927d414b609f286a3c5e1d7049": "7c5edbd3d090bb6de9a9c3685defa959" }
+    },
+    "languages": ["tgl", "eng"],
+    "country": "ph",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "cg_ptv4_sd",
+    "name": "PTV 4",
+    "sources": {
+      "streams": ["https://ucdn.mediaquest.com.ph/bpk-tv/cg_ptv4_sd/default/index.mpd"],
+      "logo": "https://qp-pldt-image-resizer-cloud-prod.akamaized.net/image/E55A5F08-C9E1-11EC-9D64-0242AC120002/0-16x9.jpg?width=1980",
+      "drm": { "f8c2a6915d744b309e186a3f7c2d8049": "1ad3243b38c60312caa6ba11f150c19c" }
+    },
+    "languages": ["tgl", "eng"],
+    "country": "ph",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "cg_ps_hd1",
+    "name": "Premier Sports HD",
+    "sources": {
+      "streams": ["https://ucdn.mediaquest.com.ph/bpk-tv/cg_ps_hd1/default/index.mpd"],
+      "logo": "https://qp-pldt-image-resizer-cloud-prod.akamaized.net/image/E55A6228-C9E1-11EC-9D64-0242AC120002/0-16x9.jpg?width=1980",
+      "drm": { "91e4c6725a834d198f602c7b9e3a5148": "4185d260443198690be03e294fdc1240" }
+    },
+    "languages": ["tgl", "eng"],
+    "country": "ph",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "dr_rockextreme",
+    "name": "Rock Extreme",
+    "sources": {
+      "streams": ["https://ucdn.mediaquest.com.ph/bpk-tv/dr_rockextreme/default/index.mpd"],
+      "logo": "https://qp-pldt-image-resizer-cloud-prod.akamaized.net/image/E55A6520-C9E1-11EC-9D64-0242AC120002/0-16x9.jpg?width=1980",
+      "drm": { "d9a4f5218c374b069e156f2d7a3c8049": "72aa902f471adf15bef2710b6b689ed0" }
+    },
+    "languages": ["tgl", "eng"],
+    "country": "ph",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "dr_tapsports",
+    "name": "Tap Sports",
+    "sources": {
+      "streams": ["https://ucdn.mediaquest.com.ph/bpk-tv/dr_tapsports/default/index.mpd"],
+      "logo": "https://qp-pldt-image-resizer-cloud-prod.akamaized.net/image/E55A6624-C9E1-11EC-9D64-0242AC120002/0-16x9.jpg?width=1980",
+      "drm": { "a6d4f8912c734b608e159f3a7d5c2046": "ec647e6c500235352a8df03c518e9b23" }
+    },
+    "languages": ["tgl", "eng"],
+    "country": "ph",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "cg_bbcearth_hd1",
+    "name": "BBC Earth HD",
+    "sources": {
+      "streams": ["https://ucdn.mediaquest.com.ph/bpk-tv/cg_bbcearth_hd1/default/index.mpd"],
+      "logo": "https://qp-pldt-image-resizer-cloud-prod.akamaized.net/image/E55A6868-C9E1-11EC-9D64-0242AC120002/0-16x9.jpg?width=1980",
+      "drm": { "4f9c6e217a354d80b9268e5c3f1a7042": "41b33eebbacf91fe6c86bd28081bf3fd" }
+    },
+    "languages": ["tgl", "eng"],
+    "country": "ph",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "cg_onesportsplus_hd1",
+    "name": "One Sports Plus HD",
+    "sources": {
+      "streams": ["https://ucdn.mediaquest.com.ph/bpk-tv/cg_onesportsplus_hd1/default/index.mpd"],
+      "logo": "https://qp-pldt-image-resizer-cloud-prod.akamaized.net/image/E55A696C-C9E1-11EC-9D64-0242AC120002/0-16x9.jpg?width=1980",
+      "drm": { "e9c4f7312a854d69b0137f6e8c2a5490": "1105fa92173b06885be336b887bc4d26" }
+    },
+    "languages": ["tgl", "eng"],
+    "country": "ph",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "dr_spotv2hd",
+    "name": "SPOTV 2 HD",
+    "sources": {
+      "streams": ["https://ucdn.mediaquest.com.ph/bpk-tv/dr_spotv2hd/default/index.mpd"],
+      "logo": "https://qp-pldt-image-resizer-cloud-prod.akamaized.net/image/E55A6A70-C9E1-11EC-9D64-0242AC120002/0-16x9.jpg?width=1980",
+      "drm": { "b2d8f6315c494e07a8129f6a3d5c2048": "6b4247def21bbd0d08629a3cb4c62ee9" }
+    },
+    "languages": ["tgl", "eng"],
+    "country": "ph",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "dr_rockentertainment",
+    "name": "Rock Entertainment",
+    "sources": {
+      "streams": ["https://ucdn.mediaquest.com.ph/bpk-tv/dr_rockentertainment/default/index.mpd"],
+      "logo": "https://qp-pldt-image-resizer-cloud-prod.akamaized.net/image/E55A6C78-C9E1-11EC-9D64-0242AC120002/0-16x9.jpg?width=1980",
+      "drm": { "86e5c7921a434f60b9287d3c9e5a6041": "fab817af24eab2a73ae89145797cf556" }
+    },
+    "languages": ["tgl", "eng"],
+    "country": "ph",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "discovery",
+    "name": "Discovery Channel",
+    "sources": {
+      "streams": ["https://ucdn.mediaquest.com.ph/bpk-tv/discovery/default/index.mpd"],
+      "logo": "https://qp-pldt-image-resizer-cloud-prod.akamaized.net/image/E55A734E-C9E1-11EC-9D64-0242AC120002/0-16x9.jpg?width=1980",
+      "drm": { "d5a7f8219c364e50b2147f6d3a8c9025": "c77d5e56c52c4065c42594422ac85e2c" }
+    },
+    "languages": ["tgl", "eng"],
+    "country": "ph",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "dr_cctv4",
+    "name": "CCTV 4",
+    "sources": {
+      "streams": ["https://ucdn.mediaquest.com.ph/bpk-tv/dr_cctv4/default/index.mpd"],
+      "logo": "https://qp-pldt-image-resizer-cloud-prod.akamaized.net/image/E55A7448-C9E1-11EC-9D64-0242AC120002/0-16x9.jpg?width=1980",
+      "drm": { "83e5c4917d624b00a2196f3c8a5e2047": "d8fae6a24d5df3fa8e17a8f4a4854426" }
+    },
+    "languages": ["tgl", "eng"],
+    "country": "ph",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "cg_pbarush_hd1",
+    "name": "PBA Rush HD",
+    "sources": {
+      "streams": ["https://ucdn.mediaquest.com.ph/bpk-tv/cg_pbarush_hd1/default/index.mpd"],
+      "logo": "https://qp-pldt-image-resizer-cloud-prod.akamaized.net/image/E55A7650-C9E1-11EC-9D64-0242AC120002/0-16x9.jpg?width=1980",
+      "drm": { "91a5e6327c844f09b2186d3a5e7c2041": "984beb3aeff3554c1a5acc04d6044e55" }
+    },
+    "languages": ["tgl", "eng"],
+    "country": "ph",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "arirang_sd",
+    "name": "Arirang",
+    "sources": {
+      "streams": ["https://ucdn.mediaquest.com.ph/bpk-tv/arirang_sd/default/index.mpd"],
+      "logo": "https://qp-pldt-image-resizer-cloud-prod.akamaized.net/image/E55A7754-C9E1-11EC-9D64-0242AC120002/0-16x9.jpg?width=1980",
+      "drm": { "7d4f9c216a834e508b165c3a7d9e2048": "9d148906d890053a00f5e581185ac066" }
+    },
+    "languages": ["tgl", "eng"],
+    "country": "ph",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "kbsworld",
+    "name": "KBS World",
+    "sources": {
+      "streams": ["https://ucdn.mediaquest.com.ph/bpk-tv/kbsworld/default/index.mpd"],
+      "logo": "https://qp-pldt-image-resizer-cloud-prod.akamaized.net/image/E55A7CE0-C9E1-11EC-9D64-0242AC120002/0-16x9.jpg?width=1980",
+      "drm": { "e8c5d2317a944f06b2186d3a9e7c5042": "ce327be0871677eb1c480d10a73eac34" }
+    },
+    "languages": ["tgl", "eng"],
+    "country": "ph",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "onenews_hd1",
+    "name": "One News HD",
+    "sources": {
+      "streams": ["https://ucdn.mediaquest.com.ph/bpk-tv/onenews_hd1/default/index.mpd"],
+      "logo": "https://qp-pldt-image-resizer-cloud-prod.akamaized.net/image/E55A7DDA-C9E1-11EC-9D64-0242AC120002/0-16x9.jpg?width=1980",
+      "drm": { "d5c8a2914e734b609f127a3d6c5e8048": "11368a3b001407d65a85b4edb410ecdd" }
+    },
+    "languages": ["tgl", "eng"],
+    "country": "ph",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "kix_hd1",
+    "name": "KIX HD",
+    "sources": {
+      "streams": ["https://ucdn.mediaquest.com.ph/bpk-tv/kix_hd1/default/index.mpd"],
+      "logo": "https://qp-pldt-image-resizer-cloud-prod.akamaized.net/image/E55A7EE8-C9E1-11EC-9D64-0242AC120002/0-16x9.jpg?width=1980",
+      "drm": { "7f4a9c312e854d67b0198c6f5a3e7240": "141f058ad1a6230e7c6f9d302ce378ef" }
+    },
+    "languages": ["tgl", "eng"],
+    "country": "ph",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "dr_lifetime",
+    "name": "Lifetime",
+    "sources": {
+      "streams": ["https://ucdn.mediaquest.com.ph/bpk-tv/dr_lifetime/default/index.mpd"],
+      "logo": "https://qp-pldt-image-resizer-cloud-prod.akamaized.net/image/E55A80E6-C9E1-11EC-9D64-0242AC120002/0-16x9.jpg?width=1980",
+      "drm": { "b9e6a3214c754f908d165a3c7e2f6048": "32300d9517f91a4acb747d360768dd00" }
+    },
+    "languages": ["tgl", "eng"],
+    "country": "ph",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "bbcworld_news_sd",
+    "name": "BBC World News",
+    "sources": {
+      "streams": ["https://ucdn.mediaquest.com.ph/bpk-tv/bbcworld_news_sd/default/index.mpd"],
+      "logo": "https://qp-pldt-image-resizer-cloud-prod.akamaized.net/image/E55A847E-C9E1-11EC-9D64-0242AC120002/0-16x9.jpg?width=1980",
+      "drm": { "f1a6e8329c574b048d216e5f3a7c9048": "8106237b47f99be13f4e941ca5bd35c5" }
+    },
+    "languages": ["tgl", "eng"],
+    "country": "ph",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "hgtv_hd1",
+    "name": "HGTV HD",
+    "sources": {
+      "streams": ["https://ucdn.mediaquest.com.ph/bpk-tv/hgtv_hd1/default/index.mpd"],
+      "logo": "https://qp-pldt-image-resizer-cloud-prod.akamaized.net/image/E55A858C-C9E1-11EC-9D64-0242AC120002/0-16x9.jpg?width=1980",
+      "drm": { "4e9a6c317d524f808b163c5a2e7d9048": "5079e2288b584f47d4bbf8d149b2a986" }
+    },
+    "languages": ["tgl", "eng"],
+    "country": "ph",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "cg_uaap_cplay_sd",
+    "name": "UAAP Varsity Channel",
+    "sources": {
+      "streams": ["https://ucdn.mediaquest.com.ph/bpk-tv/cg_uaap_cplay_sd/default/index.mpd"],
+      "logo": "https://qp-pldt-image-resizer-cloud-prod.akamaized.net/image/E55A869A-C9E1-11EC-9D64-0242AC120002/0-16x9.jpg?width=1980",
+      "drm": { "b6c9f4218d734a059e165c3d7a2f8049": "948aa5c0d0c15c70efb9257f5b75c379" }
+    },
+    "languages": ["tgl", "eng"],
+    "country": "ph",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "travel_channel_sd",
+    "name": "Travel Channel",
+    "sources": {
+      "streams": ["https://ucdn.mediaquest.com.ph/bpk-tv/travel_channel_sd/default/index.mpd"],
+      "logo": "https://qp-pldt-image-resizer-cloud-prod.akamaized.net/image/E55A8898-C9E1-11EC-9D64-0242AC120002/0-16x9.jpg?width=1980",
+      "drm": { "18c6f9235b744d81a0397e2c9f6a5048": "7974c1376447c563f5fdb41be0104ddf" }
+    },
+    "languages": ["tgl", "eng"],
+    "country": "ph",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "premiersports2hd",
+    "name": "Premier Sports 2 HD",
+    "sources": {
+      "streams": ["https://ucdn.mediaquest.com.ph/bpk-tv/premiersports2hd/default/index.mpd"],
+      "logo": "https://qp-pldt-image-resizer-cloud-prod.akamaized.net/image/E55A899C-C9E1-11EC-9D64-0242AC120002/0-16x9.jpg?width=1980",
+      "drm": { "72e4b9c13f864a52a9178d6c0e5b2394": "9390c1edae5ecf680c168daf44bf6a03" }
+    },
+    "languages": ["tgl", "eng"],
+    "country": "ph",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "hits_hd1",
+    "name": "Hits HD",
+    "sources": {
+      "streams": ["https://ucdn.mediaquest.com.ph/bpk-tv/hits_hd1/default/index.mpd"],
+      "logo": "https://qp-pldt-image-resizer-cloud-prod.akamaized.net/image/E55A8BB8-C9E1-11EC-9D64-0242AC120002/0-16x9.jpg?width=1980",
+      "drm": { "d2e8c4715a634f09b2187c6d3e9a5042": "8b11760042654021997fd07a8a0b7acc" }
+    },
+    "languages": ["tgl", "eng"],
+    "country": "ph",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "dr_aljazeera",
+    "name": "Al Jazeera",
+    "sources": {
+      "streams": ["https://ucdn.mediaquest.com.ph/bpk-tv/dr_aljazeera/default/index.mpd"],
+      "logo": "https://qp-pldt-image-resizer-cloud-prod.akamaized.net/image/E55A9284-C9E1-11EC-9D64-0242AC120002/0-16x9.jpg?width=1980",
+      "drm": { "73c5f8919d424b06a2186e7c3a5d9040": "bf46e85e8fba9f0eae0931394d478d25" }
+    },
+    "languages": ["tgl", "eng"],
+    "country": "ph",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "oneph_sd",
+    "name": "One PH",
+    "sources": {
+      "streams": ["https://ucdn.mediaquest.com.ph/bpk-tv/oneph_sd/default/index.mpd"],
+      "logo": "https://qp-pldt-image-resizer-cloud-prod.akamaized.net/image/E55A9392-C9E1-11EC-9D64-0242AC120002/0-16x9.jpg?width=1980",
+      "drm": { "5e9a3c718d464f20b9157a6c2e4d8031": "7bf8a7666a2d572fe111b5f829c99266" }
+    },
+    "languages": ["tgl", "eng"],
+    "country": "ph",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "cg_foodnetwork_hd1",
+    "name": "Food Network HD",
+    "sources": {
+      "streams": ["https://ucdn.mediaquest.com.ph/bpk-tv/cg_foodnetwork_hd1/default/index.mpd"],
+      "logo": "https://qp-pldt-image-resizer-cloud-prod.akamaized.net/image/E55A9496-C9E1-11EC-9D64-0242AC120002/0-16x9.jpg?width=1980",
+      "drm": { "b1f4a8926c374d509e218a7c3f5d6049": "15cde0b44b44f38ea936513a99606c1b" }
+    },
+    "languages": ["tgl", "eng"],
+    "country": "ph",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "depedch_sd",
+    "name": "DepEd TV",
+    "sources": {
+      "streams": ["https://ucdn.mediaquest.com.ph/bpk-tv/depedch_sd/default/index.mpd"],
+      "logo": "https://qp-pldt-image-resizer-cloud-prod.akamaized.net/image/E55A9590-C9E1-11EC-9D64-0242AC120002/0-16x9.jpg?width=1980",
+      "drm": { "c1a5e8329d644f70b2187a3c6e5d2041": "55979431f291f7dff35a43b73b3c2a36" }
+    },
+    "languages": ["tgl", "eng"],
+    "country": "ph",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "dr_historyhd",
+    "name": "History HD",
+    "sources": {
+      "streams": ["https://ucdn.mediaquest.com.ph/bpk-tv/dr_historyhd/default/index.mpd"],
+      "logo": "https://qp-pldt-image-resizer-cloud-prod.akamaized.net/image/E55A9C02-C9E1-11EC-9D64-0242AC120002/0-16x9.jpg?width=1980",
+      "drm": { "f5c7a8219d464e30b2186a3f7c5d9041": "dacc84b7010ca22f8c63a7c290461ed3" }
+    },
+    "languages": ["tgl", "eng"],
+    "country": "ph",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "fashiontvhd",
+    "name": "Fashion TV HD",
+    "sources": {
+      "streams": ["https://ucdn.mediaquest.com.ph/bpk-tv/fashiontvhd/default/index.mpd"],
+      "logo": "https://qp-pldt-image-resizer-cloud-prod.akamaized.net/image/E55A9D06-C9E1-11EC-9D64-0242AC120002/0-16x9.jpg?width=1980",
+      "drm": { "c8a4e6917f324d05b9186c5e3a2f7049": "92b4ece8c84379145045267b47f183d2" }
+    },
+    "languages": ["tgl", "eng"],
+    "country": "ph",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "celmovie_pinoy_sd",
+    "name": "Cinema One Pinoy",
+    "sources": {
+      "streams": ["https://ucdn.mediaquest.com.ph/bpk-tv/celmovie_pinoy_sd/default/index.mpd"],
+      "logo": "https://qp-pldt-image-resizer-cloud-prod.akamaized.net/image/E55A9F0E-C9E1-11EC-9D64-0242AC120002/0-16x9.jpg?width=1980",
+      "drm": { "35f8d6917a424b059e166c3a7d5f8049": "76830e1bcb5819f76b7c515e9d65cc31" }
+    },
+    "languages": ["tgl", "eng"],
+    "country": "ph",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "bloomberg_sd",
+    "name": "Bloomberg",
+    "sources": {
+      "streams": ["https://ucdn.mediaquest.com.ph/bpk-tv/bloomberg_sd/default/index.mpd"],
+      "logo": "https://qp-pldt-image-resizer-cloud-prod.akamaized.net/image/E55AA47C-C9E1-11EC-9D64-0242AC120002/0-16x9.jpg?width=1980",
+      "drm": { "19f6c8325a744d90b2618e3f7c2a5049": "784fffb38dc4fb6d5b74de822074feb4" }
+    },
+    "languages": ["tgl", "eng"],
+    "country": "ph",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "dr_nhk_japan",
+    "name": "NHK Japan",
+    "sources": {
+      "streams": ["https://ucdn.mediaquest.com.ph/bpk-tv/dr_nhk_japan/default/index.mpd"],
+      "logo": "https://qp-pldt-image-resizer-cloud-prod.akamaized.net/image/E55AA896-C9E1-11EC-9D64-0242AC120002/0-16x9.jpg?width=1980",
+      "drm": { "a3d7f5916c824e09b2158a5c3f7d2046": "32d760047f05c233d9dae35083fe0b30" }
+    },
+    "languages": ["tgl", "eng"],
+    "country": "ph",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "asianfoodnetwork_sd",
+    "name": "Asian Food Network",
+    "sources": {
+      "streams": ["https://ucdn.mediaquest.com.ph/bpk-tv/asianfoodnetwork_sd/default/index.mpd"],
+      "logo": "https://qp-pldt-image-resizer-cloud-prod.akamaized.net/image/E55AB020-C9E1-11EC-9D64-0242AC120002/0-16x9.jpg?width=1980",
+      "drm": { "f4b7c8219e364a058d295c6f3e7a1042": "d10c7f2a37c1079e6b83837423c0d6b2" }
+    },
+    "languages": ["tgl", "eng"],
+    "country": "ph",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "cg_onesports_hd",
+    "name": "One Sports HD",
+    "sources": {
+      "streams": ["https://ucdn.mediaquest.com.ph/bpk-tv/cg_onesports_hd/default/index.mpd"],
+      "logo": "https://qp-pldt-image-resizer-cloud-prod.akamaized.net/image/E55AB750-C9E1-11EC-9D64-0242AC120002/0-16x9.jpg?width=1980",
+      "drm": { "69f5a2318d744c609b125e3a7d8f2046": "182523c0bae912e17e916dd4283280e9" }
+    },
+    "languages": ["tgl", "eng"],
+    "country": "ph",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "dr_nickjr",
+    "name": "Nick Jr",
+    "sources": {
+      "streams": ["https://ucdn.mediaquest.com.ph/bpk-tv/dr_nickjr/default/index.mpd"],
+      "logo": "https://qp-pldt-image-resizer-cloud-prod.akamaized.net/image/E55AB8E0-C9E1-11EC-9D64-0242AC120002/0-16x9.jpg?width=1980",
+      "drm": { "ca7e5b318d624f099c246a3e7d5f8140": "3175f0646c504fad87e97c7677a85393" }
+    },
+    "languages": ["tgl", "eng"],
+    "country": "ph",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "cg_warnerhd",
+    "name": "Warner TV HD",
+    "sources": {
+      "streams": ["https://ucdn.mediaquest.com.ph/bpk-tv/cg_warnerhd/default/index.mpd"],
+      "logo": "https://qp-pldt-image-resizer-cloud-prod.akamaized.net/image/E55ABA02-C9E1-11EC-9D64-0242AC120002/0-16x9.jpg?width=1980",
+      "drm": { "c4a8d5319e624f078b156d3c7a5e2049": "cee9422b4a40d85589f36f1d76fb144f" }
+    },
+    "languages": ["tgl", "eng"],
+    "country": "ph",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "cg_animax_sd_new",
+    "name": "Animax",
+    "sources": {
+      "streams": ["https://ucdn.mediaquest.com.ph/bpk-tv/cg_animax_sd_new/default/index.mpd"],
+      "logo": "https://qp-pldt-image-resizer-cloud-prod.akamaized.net/image/E55ABB06-C9E1-11EC-9D64-0242AC120002/0-16x9.jpg?width=1980",
+      "drm": { "a7d3f5916c844b209e158f3a7d5c2046": "021fe5515e7dfb1a00a98d51abd0cb7f" }
+    },
+    "languages": ["tgl", "eng"],
+    "country": "ph",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "ibc13_sd_new",
+    "name": "IBC 13",
+    "sources": {
+      "streams": ["https://ucdn.mediaquest.com.ph/bpk-tv/ibc13_sd_new/default/index.mpd"],
+      "logo": "https://qp-pldt-image-resizer-cloud-prod.akamaized.net/image/E55ABC0A-C9E1-11EC-9D64-0242AC120002/0-16x9.jpg?width=1980",
+      "drm": { "f4a8d6216c954e709b187d3a5f2c8049": "34710df996a4089ee6f7e8deb7f46586" }
+    },
+    "languages": ["tgl", "eng"],
+    "country": "ph",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "cg_axn_sd",
+    "name": "AXN",
+    "sources": {
+      "streams": ["https://ucdn.mediaquest.com.ph/bpk-tv/cg_axn_sd/default/index.mpd"],
+      "logo": "https://qp-pldt-image-resizer-cloud-prod.akamaized.net/image/E55AC36C-C9E1-11EC-9D64-0242AC120002/0-16x9.jpg?width=1980",
+      "drm": { "c7e5a2199d644b318f702a6c4e5d8139": "300778996b5a71594db508982256f365" }
+    },
+    "languages": ["tgl", "eng"],
+    "country": "ph",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "cg_tapmovies_hd1",
+    "name": "TAP Movies HD",
+    "sources": {
+      "streams": ["https://ucdn.mediaquest.com.ph/bpk-tv/cg_tapmovies_hd1/default/index.mpd"],
+      "logo": "https://qp-pldt-image-resizer-cloud-prod.akamaized.net/image/E55AC48E-C9E1-11EC-9D64-0242AC120002/0-16x9.jpg?width=1980",
+      "drm": { "65d8c4912f734a90b8163e7c5d9a2041": "fd495b984013da4e26f83b1a921c0a15" }
+    },
+    "languages": ["tgl", "eng"],
+    "country": "ph",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "cg_moonbug_kids_sd",
+    "name": "Moonbug Kids",
+    "sources": {
+      "streams": ["https://ucdn.mediaquest.com.ph/bpk-tv/cg_moonbug_kids_sd/default/index.mpd"],
+      "logo": "https://qp-pldt-image-resizer-cloud-prod.akamaized.net/image/E55AC696-C9E1-11EC-9D64-0242AC120002/0-16x9.jpg?width=1980",
+      "drm": { "48e7d3219c564f80b2147a5d3e6c2048": "23a7b41054c60983ad020652f7ffa06e" }
+    },
+    "languages": ["tgl", "eng"],
+    "country": "ph",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "france24",
+    "name": "France 24",
+    "sources": {
+      "streams": ["https://ucdn.mediaquest.com.ph/bpk-tv/france24/default/index.mpd"],
+      "logo": "https://qp-pldt-image-resizer-cloud-prod.akamaized.net/image/E55AC9B6-C9E1-11EC-9D64-0242AC120002/0-16x9.jpg?width=1980",
+      "drm": { "92d8f3416c754b09a2187e5d3a9c6042": "4e668d238bc656b7d2c7535757aa9531" }
+    },
+    "languages": ["tgl", "eng"],
+    "country": "ph",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "hits_movies",
+    "name": "Hits Movies",
+    "sources": {
+      "streams": ["https://ucdn.mediaquest.com.ph/bpk-tv/hitsmovies/default/index.mpd"],
+      "logo": "https://qp-pldt-image-resizer-cloud-prod.akamaized.net/image/E55ACF06-C9E1-11EC-9D64-0242AC120002/0-16x9.jpg?width=1980",
+      "drm": { "45c9e7328b614d059f247a6c3e5d1048": "13ef5feae7c84eb06bcc655a225fb01d" }
+    },
+    "languages": ["tgl", "eng"],
+    "country": "ph",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "channelnewsasia",
+    "name": "Channel NewsAsia",
+    "sources": {
+      "streams": ["https://ucdn.mediaquest.com.ph/bpk-tv/channelnewsasia/default/index.mpd"],
+      "logo": "https://qp-pldt-image-resizer-cloud-prod.akamaized.net/image/E55AD122-C9E1-11EC-9D64-0242AC120002/0-16x9.jpg?width=1980",
+      "drm": { "56d8c4917a234e60b9159f3a6c7d2048": "e6f0a100b6a2fcda66e8554f8c9b510b" }
+    },
+    "languages": ["tgl", "eng"],
+    "country": "ph",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "cg_thrill_sd",
+    "name": "Thrill",
+    "sources": {
+      "streams": ["https://ucdn.mediaquest.com.ph/bpk-tv/cg_thrill_sd/default/index.mpd"],
+      "logo": "https://qp-pldt-image-resizer-cloud-prod.akamaized.net/image/E55AD230-C9E1-11EC-9D64-0242AC120002/0-16x9.jpg?width=1980",
+      "drm": { "b8c3d5906e424f17a9215d8c7a2e6043": "02ce48f1b48f7cbdc3e2703a56e8fa31" }
+    },
+    "languages": ["tgl", "eng"],
+    "country": "ph",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "crime_invest",
+    "name": "Crime & Investigation",
+    "sources": {
+      "streams": ["https://ucdn.mediaquest.com.ph/bpk-tv/crime_invest/default/index.mpd"],
+      "logo": "https://qp-pldt-image-resizer-cloud-prod.akamaized.net/image/E55AD5C8-C9E1-11EC-9D64-0242AC120002/0-16x9.jpg?width=1980",
+      "drm": { "e7a3d5916c824b459f105d8e2c7a3046": "616f8ab0c416966e8de415cb60e9e6cf" }
+    },
+    "languages": ["tgl", "eng"],
+    "country": "ph",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "buko",
+    "name": "Buko",
+    "sources": {
+      "streams": ["https://ucdn.mediaquest.com.ph/bpk-tv/cg_buko_sd/default/index.mpd"],
+      "logo": "https://qp-pldt-image-resizer-cloud-prod.akamaized.net/image/E55AD956-C9E1-11EC-9D64-0242AC120002/0-16x9.jpg?width=1980",
+      "drm": { "c8b1d5f42a674e93b8016f2d9c7a5e34": "168bbf02d7eca252a61a402e25cb33f5" }
+    },
+    "languages": ["tgl", "eng"],
+    "country": "ph",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "knowledge_channel",
+    "name": "Knowledge Channel",
+    "sources": {
+      "streams": ["https://ucdn.mediaquest.com.ph/bpk-tv/knowledge_channel/default/index.mpd"],
+      "logo": "https://qp-pldt-image-resizer-cloud-prod.akamaized.net/image/E55ADA5A-C9E1-11EC-9D64-0242AC120002/0-16x9.jpg?width=1980",
+      "drm": { "84d2f6917b354c08a9163e5d8f2a7049": "192c69ef479dd7e3fccc908d6c5dbb3a" }
+    },
+    "languages": ["tgl", "eng"],
+    "country": "ph",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "dr_tv5_monde",
+    "name": "TV5 Monde",
+    "sources": {
+      "streams": ["https://ucdn.mediaquest.com.ph/bpk-tv/dr_tv5_monde/default/index.mpd"],
+      "logo": "https://qp-pldt-image-resizer-cloud-prod.akamaized.net/image/E55ADB5E-C9E1-11EC-9D64-0242AC120002/0-16x9.jpg?width=1980",
+      "drm": { "e6b4c8217a954d309f165c8e2a3d7049": "1acbc3a347d31fa2236f180574342e71" }
+    },
+    "languages": ["tgl", "eng"],
+    "country": "ph",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "dr_nickelodeon",
+    "name": "Nickelodeon",
+    "sources": {
+      "streams": ["https://ucdn.mediaquest.com.ph/bpk-tv/dr_nickelodeon/default/index.mpd"],
+      "logo": "https://qp-pldt-image-resizer-cloud-prod.akamaized.net/image/E55ADD5C-C9E1-11EC-9D64-0242AC120002/0-16x9.jpg?width=1980",
+      "drm": { "81f3e6924c754a08b9215d7e9c3f6048": "094cd48e9729cb8bcb0e03e848fc8751" }
+    },
+    "languages": ["tgl", "eng"],
+    "country": "ph",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "Studio_Universal",
+    "name": "Studio Universal",
+    "sources": {
+      "streams": ["https://ucdn.mediaquest.com.ph/bpk-tv/cg_studio_universal_hd/default/index.mpd"],
+      "logo": "https://qp-pldt-image-resizer-cloud-prod.akamaized.net/image/B3F8E1A6-2C75-49D0-A4B9-8E613F7C529D//0-3x1.jpg?width=1366",
+      "drm": { "f8391e9130634854b4614f02ec028ea7": "9b9640f873cf906b91dd03c02612d5ce" }
+    },
+    "languages": ["tgl", "eng"],
+    "country": "ph",
+    "isGeoBlocked": false
   }
 
+
+  
   
 ]
