@@ -1,4 +1,44 @@
 [
+
+  {
+    "nanoid": "cinema_one_global",
+    "name": "Cinema One Global",
+    "sources": {
+      "streams": ["https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01006-abs-cbn-cinemaone-dash-abscbnono/index.mpd"],
+      "logo": "https://s.pngkit.com/png/small/357-3578647_cinema-one-logo-cinema-one-logo-png.png",
+      "drm": { "58d0e56991194043b8fb82feb4db7276": "c116c612201e178193693eced13d7319" }
+    },
+    "languages": ["tgl", "eng"],
+    "country": "ph",
+    "isGeoBlocked": false,
+    "category": "Local"
+  },
+  {
+    "nanoid": "cinemo_global",
+    "name": "Cinemo Global",
+    "sources": {
+      "streams": ["https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01006-abs-cbn-cinemo-dash-abscbnono/index.mpd"],
+      "logo": "",
+      "drm": { "aa8aebe35ccc4541b7ce6292efcb1bfb": "f06b6031a3604cc6708c14d83f1a1b27" }
+    },
+    "languages": ["tgl", "eng"],
+    "country": "ph",
+    "isGeoBlocked": false,
+    "category": "Local"
+  },
+  {
+    "nanoid": "tfc",
+    "name": "TFC",
+    "sources": {
+      "streams": ["https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01006-abs-cbn-tfcasia-dash-abscbnono/index.mpd"],
+      "logo": "https://content.osn.com/bob/745x419/TFC.jpg",
+      "drm": { "9568cc84e1d944f38eac304517eab6fd": "2c8306892361e3fba18cb142f31ec775" }
+    },
+    "languages": ["tgl", "eng"],
+    "country": "ph",
+    "isGeoBlocked": false,
+    "category": "Entertainment"
+  },
   {
     "nanoid": "3RSMovieBox",
     "name": "3RS MOVIE BOX",
