@@ -1,18 +1,44 @@
 [
 
- {
-  "nanoid": "converge_solarflix",
-  "name": "Solarflix",
-  "sources": {
-    "streams": ["http://136.239.159.18:6610/001/2/ch00000090990000001243/manifest.mpd?AuthInfo=v87HD9rEhwHiAdYyrP20Tg5pgSMSITY%2FHYvvCWJRp%2BpbUxUxZzyq5Czg7gUnQAcvytokK1MIobcue1ImXa0ZEA%3D%3D&version=v1.0&BreakPoint=0&virtualDomain=001.live_hls.zte.com&programid=ch00000000000000001543&contentid=ch00000000000000001543&videoid=ch00000090990000001243&recommendtype=0&userid=1633620334084&boid=001&stbid=02%3A00%3A00%3A00%3A00%3A00&terminalflag=1&profilecode=&usersessionid=B91ZY82QQ8UXXX&NeedJITP=1&JITPMediaType=DASH&JITPDRMType=NO"],
-    "logo": "https://i.imgur.com/OgBDJ75.png",
-    "drm": {}
+{
+    "nanoid": "gma_pinoy",
+    "name": "GMA Pinoy",
+    "sources": {
+      "streams": ["https://abslive.akamaized.net/dash/live/2099522/gmapt3/manifest.mpd"],
+      "logo": "https://i.imgur.com/cWCVP3j.png",
+      "drm": { "7b5d15a7385546768aca9fd505ad5e16": "f534393c84c1a9c17fa36bc3a4380981" }
+    },
+    "languages": ["tgl", "eng"],
+    "country": "ph",
+    "isGeoBlocked": false,
+    "category": "Local"
   },
-  "languages": ["tgl", "eng"],
-  "country": "ph",
-  "isGeoBlocked": false,
-  "category": "Movies"
-},
+  {
+    "nanoid": "cinema_one_ph",
+    "name": "Cinema One PH",
+    "sources": {
+      "streams": ["https://abslive.akamaized.net/dash/live/2027618/c1ph/manifest.mpd"],
+      "logo": "https://upload.wikimedia.org/wikipedia/en/thumb/6/6d/Cinema_One_2013_logo.svg/960px-Cinema_One_2013_logo.svg.png",
+      "drm": { "55eddd1e157e4c3b830866e4679e7032": "525030e984567ba8df0af80660952368" }
+    },
+    "languages": ["tgl", "eng"],
+    "country": "ph",
+    "isGeoBlocked": false,
+    "category": "Local"
+  },
+  {
+    "nanoid": "movies_now",
+    "name": "Movies Now",
+    "sources": {
+      "streams": ["https://times-ott-live.akamaized.net/moviesnow_wv_drm/index.mpd"],
+      "logo": "https://i.imgur.com/lShH4Z8.png",
+      "drm": { "40f019b86241d23ef075633fd7f1e927": "058dec845bd340178a388edd104a015e" }
+    },
+    "languages": ["eng"],
+    "country": "in",
+    "isGeoBlocked": false,
+    "category": "Local"
+  },
   {
     "nanoid": "3RSMovieBox",
     "name": "3RS MOVIE BOX",
