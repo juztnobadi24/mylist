@@ -1,33 +1,5 @@
 [
   {
-    "nanoid": "FlameGospel1",
-    "name": "Flame Gospel Radio",
-    "sources": {
-      "streams": [
-        "https://stream.zeno.fm/1ruppedsd6quv"
-      ]
-    },
-    "languages": [
-      "eng"
-    ],
-    "country": "ph",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "Station1Radio",
-    "name": "Station 1 Radio",
-    "sources": {
-      "streams": [
-        "https://stream.zeno.fm/6a9w4h8xqg0uv?aw_0_req_lsid=376d510357a82bad906197fa7ba84f93"
-      ]
-    },
-    "languages": [
-      "eng"
-    ],
-    "country": "ph",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "LoveRadio907",
     "name": "90.7 Love Radio",
     "sources": {
@@ -38,6 +10,21 @@
     "languages": [
       "tgl",
       "eng"
+    ],
+    "country": "ph",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "YesFMCebu915",
+    "name": "91.5 Yes FM Cebu",
+    "sources": {
+      "streams": [
+        "https://yesfmcebu.radioca.st/;"
+      ]
+    },
+    "languages": [
+      "ceb",
+      "fil"
     ],
     "country": "ph",
     "isGeoBlocked": false
@@ -87,6 +74,20 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "BomboRadyoCebu",
+    "name": "Bombo Radyo Cebu",
+    "sources": {
+      "streams": [
+        "https://stream.zeno.fm/q4f0ws6zxy5tv"
+      ]
+    },
+    "languages": [
+      "ceb"
+    ],
+    "country": "ph",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "DreamstarTV",
     "name": "DREAMSTAR TELERADIO",
     "sources": {
@@ -96,6 +97,49 @@
     },
     "languages": [
       "tgl",
+      "eng"
+    ],
+    "country": "ph",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "DYHPRMNCebu",
+    "name": "DYHP RMN Cebu",
+    "sources": {
+      "streams": [
+        "https://stream.zeno.fm/w9a6hxvphnzuv"
+      ]
+    },
+    "languages": [
+      "ceb"
+    ],
+    "country": "ph",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "FlameGospel1",
+    "name": "Flame Gospel Radio",
+    "sources": {
+      "streams": [
+        "https://stream.zeno.fm/1ruppedsd6quv"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "ph",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "GospelRadioCebu",
+    "name": "Gospel Radio Cebu",
+    "sources": {
+      "streams": [
+        "https://stream.zeno.fm/4jdb51shniquv"
+      ]
+    },
+    "languages": [
+      "ceb",
       "eng"
     ],
     "country": "ph",
@@ -121,6 +165,20 @@
     "sources": {
       "streams": [
         "https://stream-155.zeno.fm/e9d0qhpxmv8uv"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "ph",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "Station1Radio",
+    "name": "Station 1 Radio",
+    "sources": {
+      "streams": [
+        "https://stream.zeno.fm/6a9w4h8xqg0uv?aw_0_req_lsid=376d510357a82bad906197fa7ba84f93"
       ]
     },
     "languages": [
